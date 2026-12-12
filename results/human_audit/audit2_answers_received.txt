@@ -1,0 +1,2 @@
+Start: 2:10 PM Finish: 2:17 PM
+K01: yes 25 K02: yes 21 K03: no K04: yes 21 K05: yes 17 K06: no K07: no K08: yes 122 K09: yes 1 K10: yes 21 K11: yes 13 K12: yes 5 K13: no K14: no K15: no K16: yes 6 K17: no K18: yes 6 K19: yes 5 K20: no K21: no K22: yes 13 K23: no K24: no K25: no K26: no K27: yes 21 K28: yes 107 K29: yes 1 K30: no K31: yes 25 K32: yes 21 K33: no K34: no K35: yes 69 K36: no K37: no K38: no K39: no K40: no

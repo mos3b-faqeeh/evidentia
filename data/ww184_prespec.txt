@@ -1,0 +1,1 @@
+PRESPEC Who&When (2026-11-16): primary = exact accuracy B - A, gpt-4.1-mini, 184 traj x 1 run; expectation B >= A (labels share Protocol B's first-mistake definition). Secondary: five-class profile, no-failure rate under A, near-miss direction, replication on gpt-4o-mini.

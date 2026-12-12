@@ -1,0 +1,22 @@
+[
+ {
+  "trajectory_id": "trail_gaia_d2868d12880a",
+  "split": "gaia",
+  "n_steps": 17
+ },
+ {
+  "trajectory_id": "trail_gaia_f510c80d120d",
+  "split": "gaia",
+  "n_steps": 7
+ },
+ {
+  "trajectory_id": "trail_gaia_fa31e4af04a2",
+  "split": "gaia",
+  "n_steps": 9
+ },
+ {
+  "trajectory_id": "trail_swe_a18532f89230",
+  "split": "swe",
+  "n_steps": 20
+ }
+]

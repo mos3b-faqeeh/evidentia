@@ -1,0 +1,110 @@
+[
+ {
+  "judge": "gpt-4.1-mini",
+  "protocol": "A",
+  "n_specific": 45,
+  "acc_specific": 0.667,
+  "n_other": 87,
+  "acc_other": 0.023,
+  "diff": 0.644,
+  "ci": [
+   0.5,
+   0.778
+  ],
+  "auroc_specificity": 0.894,
+  "auroc_self_consistency": 0.636,
+  "auroc_length": 0.492,
+  "auroc_cites_step": 0.565,
+  "share_specific": 0.341
+ },
+ {
+  "judge": "gpt-4.1-mini",
+  "protocol": "B",
+  "n_specific": 38,
+  "acc_specific": 0.368,
+  "n_other": 94,
+  "acc_other": 0.17,
+  "diff": 0.198,
+  "ci": [
+   0.029,
+   0.372
+  ],
+  "auroc_specificity": 0.616,
+  "auroc_self_consistency": 0.544,
+  "auroc_length": 0.411,
+  "auroc_cites_step": 0.48,
+  "share_specific": 0.288
+ },
+ {
+  "judge": "gpt-4o-mini",
+  "protocol": "A",
+  "n_specific": 13,
+  "acc_specific": 0.769,
+  "n_other": 119,
+  "acc_other": 0.101,
+  "diff": 0.668,
+  "ci": [
+   0.421,
+   0.881
+  ],
+  "auroc_specificity": 0.714,
+  "auroc_self_consistency": 0.537,
+  "auroc_length": 0.425,
+  "auroc_cites_step": 0.555,
+  "share_specific": 0.098
+ },
+ {
+  "judge": "gpt-4o-mini",
+  "protocol": "B",
+  "n_specific": 6,
+  "acc_specific": 0,
+  "n_other": 126,
+  "acc_other": 0.167,
+  "diff": -0.167,
+  "ci": [
+   -0.238,
+   -0.103
+  ],
+  "auroc_specificity": 0.473,
+  "auroc_self_consistency": 0.5,
+  "auroc_length": 0.314,
+  "auroc_cites_step": 0.5,
+  "share_specific": 0.045
+ },
+ {
+  "judge": "gpt-4.1",
+  "protocol": "A",
+  "n_specific": 47,
+  "acc_specific": 0.617,
+  "n_other": 85,
+  "acc_other": 0.082,
+  "diff": 0.535,
+  "ci": [
+   0.379,
+   0.684
+  ],
+  "auroc_specificity": 0.809,
+  "auroc_self_consistency": 0.595,
+  "auroc_length": 0.304,
+  "auroc_cites_step": 0.505,
+  "share_specific": 0.356
+ },
+ {
+  "judge": "gpt-4.1",
+  "protocol": "B",
+  "n_specific": 40,
+  "acc_specific": 0.225,
+  "n_other": 92,
+  "acc_other": 0.098,
+  "diff": 0.127,
+  "ci": [
+   -0.01,
+   0.277
+  ],
+  "auroc_specificity": 0.614,
+  "auroc_self_consistency": 0.618,
+  "auroc_length": 0.418,
+  "auroc_cites_step": 0.469,
+  "share_specific": 0.303
+ }
+]

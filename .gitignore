@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+*.log
+raw_benchmarks/
+work/

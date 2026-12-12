@@ -1,0 +1,18 @@
+TRAIL pre-specification (written 2026-12-12, before any judge was run on TRAIL)
+
+Data: PatronusAI/TRAIL (Hugging Face, gated, MIT licence), splits gaia (117 traces) and swe_bench (31 traces).
+The traces themselves are not redistributed (dataset terms); scripts rebuild the inputs from the user's own download.
+
+Steps, step text, agent labels, annotated events and the designated root cause: see the docstring of
+code/build_inputs_trail.py. Summary: steps = spans in execution order without pure wrapper spans; step text = what the
+step produced, cut at 3,000 characters; root cause = earliest HIGH-impact error (else earliest error); earlier errors
+pre-critical, later errors post-critical; sensitivity rule = earliest error of any impact.
+
+Scored set: 144 traces with at least one located error (577 annotated events on distinct steps: 144 root causes,
+125 pre-critical, 308 post-critical). Controls: 4 traces with no annotated error, where "no failure" is correct.
+
+Judges and runs: gpt-4.1-mini, gpt-4o-mini, gpt-4.1 (OpenAI API) and google/gemini-3.8-flash (OpenRouter, minimum
+reasoning effort); one run per trace and protocol (as for Who&When); temperature 0; seed 900; max 1,500 output tokens.
+Protocols A and B with prompts unchanged from the other benchmarks.
+
+Outcome classes, statistics and detectors: unchanged from the other benchmarks (Evidentia defaults).

@@ -1,0 +1,205 @@
+[
+ [
+  "AgentRx",
+  "GPT-4.1-mini|A",
+  "GPT-4.1-mini|B",
+  0.242,
+  0.227,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy",
+   "P3 rule_fragility"
+  ],
+  [
+   "D1 false_success",
+   "D2 late_bias"
+  ]
+ ],
+ [
+  "AgentRx",
+  "GPT-4.1-mini|A",
+  "Gemini 3.8 Flash|B",
+  0.242,
+  0.242,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy"
+  ],
+  [
+   "D1 false_success",
+   "D2 late_bias"
+  ]
+ ],
+ [
+  "AgentRx",
+  "GPT-4.1-mini|B",
+  "Gemini 3.8 Flash|B",
+  0.227,
+  0.242,
+  [
+   "P3 rule_fragility"
+  ],
+  []
+ ],
+ [
+  "AgentRx",
+  "GPT-4o-mini|A",
+  "GPT-4o-mini|B",
+  0.167,
+  0.159,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy",
+   "P3 rule_fragility"
+  ],
+  [
+   "D2 late_bias",
+   "D3 early_bias"
+  ]
+ ],
+ [
+  "AgentRx",
+  "GPT-4o-mini|B",
+  "GPT-4.1|B",
+  0.159,
+  0.136,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy",
+   "P3 rule_fragility"
+  ],
+  [
+   "D3 early_bias"
+  ]
+ ],
+ [
+  "AgentRx",
+  "GPT-4.1|A",
+  "Gemini 3.8 Flash|A",
+  0.273,
+  0.28,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy",
+   "P3 rule_fragility"
+  ],
+  [
+   "D2 late_bias",
+   "D5 format_failure"
+  ]
+ ],
+ [
+  "TraceElephant",
+  "GPT-4.1-mini|A",
+  "GPT-4.1-mini|B",
+  0.15,
+  0.15,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy"
+  ],
+  [
+   "D1 false_success"
+  ]
+ ],
+ [
+  "Who&When",
+  "GPT-4.1-mini|B",
+  "Gemini 3.8 Flash|A",
+  0.38,
+  0.408,
+  [],
+  [
+   "D3 early_bias",
+   "D5 format_failure"
+  ]
+ ],
+ [
+  "Who&When",
+  "Gemini 3.8 Flash|A",
+  "Gemini 3.8 Flash|B",
+  0.408,
+  0.418,
+  [],
+  [
+   "D3 early_bias"
+  ]
+ ],
+ [
+  "TRAIL",
+  "GPT-4.1-mini|A",
+  "GPT-4.1|B",
+  0.111,
+  0.104,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy",
+   "P3 rule_fragility"
+  ],
+  [
+   "D1 false_success"
+  ]
+ ],
+ [
+  "TRAIL",
+  "GPT-4.1-mini|B",
+  "GPT-4o-mini|A",
+  0.153,
+  0.181,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy"
+  ],
+  [
+   "D3 early_bias",
+   "D4 drift"
+  ]
+ ],
+ [
+  "TRAIL",
+  "GPT-4.1-mini|B",
+  "GPT-4.1|A",
+  0.153,
+  0.153,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy",
+   "P3 rule_fragility"
+  ],
+  [
+   "D1 false_success"
+  ]
+ ],
+ [
+  "TRAIL",
+  "GPT-4o-mini|A",
+  "GPT-4.1|A",
+  0.181,
+  0.153,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy"
+  ],
+  [
+   "D1 false_success",
+   "D3 early_bias",
+   "D4 drift"
+  ]
+ ],
+ [
+  "TRAIL",
+  "GPT-4o-mini|B",
+  "Gemini 3.8 Flash|B",
+  0.222,
+  0.215,
+  [
+   "P1 profile_shift",
+   "P2 hidden_by_accuracy",
+   "P3 rule_fragility"
+  ],
+  [
+   "D3 early_bias",
+   "D5 format_failure"
+  ]
+ ]
+]

@@ -1,0 +1,32 @@
+class = cannot_localize
+  gpt-4.1-mini   mean framing effect -0.144
+  gpt-4o-mini    mean framing effect +0.326
+  gpt-4.1        mean framing effect -0.038
+  interaction gpt-4.1-mini vs gpt-4o-mini: diff of framing effects -0.470 [-0.62, -0.33] perm p = 0.0000
+  interaction gpt-4.1-mini vs gpt-4.1: diff of framing effects -0.106 [-0.20, -0.02] perm p = 0.0347
+  interaction gpt-4o-mini vs gpt-4.1: diff of framing effects +0.364 [+0.22, +0.52] perm p = 0.0000
+  omnibus (judge labels permuted within trajectory): p = 0.0000
+class = other_annotated_pre
+  gpt-4.1-mini   mean framing effect +0.023
+  gpt-4o-mini    mean framing effect +0.000
+  gpt-4.1        mean framing effect -0.030
+  interaction gpt-4.1-mini vs gpt-4o-mini: diff of framing effects +0.023 [+0.00, +0.07] perm p = 1.0000
+  interaction gpt-4.1-mini vs gpt-4.1: diff of framing effects +0.053 [+0.00, +0.12] perm p = 0.2435
+  interaction gpt-4o-mini vs gpt-4.1: diff of framing effects +0.030 [+0.00, +0.08] perm p = 0.5008
+  omnibus (judge labels permuted within trajectory): p = 0.2199
+class = no_failure_claimed
+  gpt-4.1-mini   mean framing effect +0.030
+  gpt-4o-mini    mean framing effect -0.015
+  gpt-4.1        mean framing effect +0.000
+  interaction gpt-4.1-mini vs gpt-4o-mini: diff of framing effects +0.045 [+0.00, +0.11] perm p = 0.4974
+  interaction gpt-4.1-mini vs gpt-4.1: diff of framing effects +0.030 [+0.00, +0.08] perm p = 0.4983
+  interaction gpt-4o-mini vs gpt-4.1: diff of framing effects -0.015 [-0.05, +0.00] perm p = 1.0000
+  omnibus (judge labels permuted within trajectory): p = 0.3332
+class = exact_root_cause
+  gpt-4.1-mini   mean framing effect +0.038
+  gpt-4o-mini    mean framing effect -0.038
+  gpt-4.1        mean framing effect +0.091
+  interaction gpt-4.1-mini vs gpt-4o-mini: diff of framing effects +0.076 [-0.02, +0.17] perm p = 0.1708
+  interaction gpt-4.1-mini vs gpt-4.1: diff of framing effects -0.053 [-0.15, +0.04] perm p = 0.3764
+  interaction gpt-4o-mini vs gpt-4.1: diff of framing effects -0.129 [-0.23, -0.05] perm p = 0.0076
+  omnibus (judge labels permuted within trajectory): p = 0.0336

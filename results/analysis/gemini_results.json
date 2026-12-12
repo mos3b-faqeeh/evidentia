@@ -1,0 +1,227 @@
+{
+ "judge": "google/gemini-3.8-flash via OpenRouter, temperature 0, minimum reasoning effort, max 1,500 output tokens",
+ "agentrx": {
+  "A": {
+   "n": 132,
+   "counts": {
+    "exact_root_cause": 37,
+    "near_miss_pm1": 13,
+    "other_annotated_pre": 1,
+    "other_annotated_post": 43,
+    "off_event": 30,
+    "no_failure_claimed": 1,
+    "invalid": 7
+   },
+   "miss_median": 20,
+   "miss_later": 70,
+   "miss_earlier": 17,
+   "near_miss_after": 4,
+   "near_miss_before": 9
+  },
+  "B": {
+   "n": 132,
+   "counts": {
+    "exact_root_cause": 32,
+    "near_miss_pm1": 17,
+    "other_annotated_pre": 6,
+    "other_annotated_post": 13,
+    "off_event": 61,
+    "invalid": 3
+   },
+   "miss_median": -1,
+   "miss_later": 48,
+   "miss_earlier": 49,
+   "near_miss_after": 4,
+   "near_miss_before": 13
+  },
+  "B_minus_A": {
+   "exact": [
+    -0.04,
+    [
+     -0.14,
+     0.05
+    ]
+   ],
+   "post_critical": [
+    -0.23,
+    [
+     -0.36,
+     -0.11
+    ]
+   ],
+   "pre_critical": [
+    0.04,
+    [
+     -0.01,
+     0.1
+    ]
+   ],
+   "off_event": [
+    0.23,
+    [
+     0.11,
+     0.36
+    ]
+   ]
+  },
+  "by_category": {
+   "A": {
+    "Instruction/Plan Adherence Failure": {
+     "trajectories": 8,
+     "exact_rate": 0.0
+    },
+    "Misinterpretation of Tool Output": {
+     "trajectories": 15,
+     "exact_rate": 0.16
+    },
+    "Intent not supported": {
+     "trajectories": 3,
+     "exact_rate": 0.0
+    },
+    "Invention of new information": {
+     "trajectories": 4,
+     "exact_rate": 0.0
+    },
+    "Guardrails Triggered": {
+     "trajectories": 9,
+     "exact_rate": 0.96
+    },
+    "Intent Plan Misalignment": {
+     "trajectories": 4,
+     "exact_rate": 0.25
+    },
+    "System Failure": {
+     "trajectories": 1,
+     "exact_rate": 0.33
+    }
+   },
+   "B": {
+    "Instruction/Plan Adherence Failure": {
+     "trajectories": 8,
+     "exact_rate": 0.04
+    },
+    "Misinterpretation of Tool Output": {
+     "trajectories": 15,
+     "exact_rate": 0.24
+    },
+    "Intent not supported": {
+     "trajectories": 3,
+     "exact_rate": 0.0
+    },
+    "Invention of new information": {
+     "trajectories": 4,
+     "exact_rate": 0.17
+    },
+    "Guardrails Triggered": {
+     "trajectories": 9,
+     "exact_rate": 0.56
+    },
+    "Intent Plan Misalignment": {
+     "trajectories": 4,
+     "exact_rate": 0.25
+    },
+    "System Failure": {
+     "trajectories": 1,
+     "exact_rate": 0.0
+    }
+   }
+  },
+  "by_agent": {
+   "A": {
+    "WebSurfer": {
+     "trajectories": 16,
+     "exact_rate": 0.46
+    },
+    "Orchestrator": {
+     "trajectories": 23,
+     "exact_rate": 0.14
+    },
+    "Assistant": {
+     "trajectories": 2,
+     "exact_rate": 0.5
+    },
+    "FileSurfer": {
+     "trajectories": 1,
+     "exact_rate": 0.0
+    },
+    "Websurfer": {
+     "trajectories": 2,
+     "exact_rate": 0.33
+    }
+   },
+   "B": {
+    "WebSurfer": {
+     "trajectories": 16,
+     "exact_rate": 0.33
+    },
+    "Orchestrator": {
+     "trajectories": 23,
+     "exact_rate": 0.19
+    },
+    "Assistant": {
+     "trajectories": 2,
+     "exact_rate": 0.5
+    },
+    "FileSurfer": {
+     "trajectories": 1,
+     "exact_rate": 0.0
+    },
+    "Websurfer": {
+     "trajectories": 2,
+     "exact_rate": 0.0
+    }
+   }
+  }
+ },
+ "whowhen": {
+  "A": {
+   "n": 184,
+   "counts": {
+    "exact_root_cause": 75,
+    "near_miss_pm1": 16,
+    "off_event": 88,
+    "invalid": 5
+   },
+   "miss_median": 4.0,
+   "miss_later": 64,
+   "miss_earlier": 40,
+   "near_miss_after": 5,
+   "near_miss_before": 11,
+   "exact_rate_ww_algorithm": 0.5,
+   "exact_rate_ww_hand": 0.21
+  },
+  "B": {
+   "n": 184,
+   "counts": {
+    "exact_root_cause": 77,
+    "near_miss_pm1": 16,
+    "off_event": 86,
+    "invalid": 5
+   },
+   "miss_median": -1.0,
+   "miss_later": 45,
+   "miss_earlier": 57,
+   "near_miss_after": 5,
+   "near_miss_before": 11,
+   "exact_rate_ww_algorithm": 0.48,
+   "exact_rate_ww_hand": 0.28,
+   "agent_match": 114
+  },
+  "B_minus_A": {
+   "exact": [
+    0.01,
+    [
+     -0.05,
+     0.07
+    ]
+   ],
+   "off_event": [
+    -0.01,
+    [
+     -0.07,
+     0.05
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "design": {
+  "p_exact": 0.25,
+  "strengths": [
+   0.1,
+   0.25,
+   0.5
+  ],
+  "replicates": 20,
+  "benchmarks": {
+   "AgentRx": 44,
+   "TraceElephant": 40,
+   "Who&When": 184,
+   "TRAIL": 144
+  }
+ },
+ "exact_accuracy_spread_within_replicate": 0.0,
+ "recall": {
+  "false_success": {
+   "0.1": {
+    "AgentRx": 0.2,
+    "TraceElephant": 0.2,
+    "Who&When": 1.0,
+    "TRAIL": 0.95
+   },
+   "0.25": {
+    "AgentRx": 0.95,
+    "TraceElephant": 0.9,
+    "Who&When": 1.0,
+    "TRAIL": 1.0
+   },
+   "0.5": {
+    "AgentRx": 1.0,
+    "TraceElephant": 1.0,
+    "Who&When": 1.0,
+    "TRAIL": 1.0
+   },
+   "all": 0.85
+  },
+  "late": {
+   "0.1": {
+    "AgentRx": 0.1,
+    "TraceElephant": 0.0,
+    "Who&When": 0.0,
+    "TRAIL": 0.0
+   },
+   "0.25": {
+    "AgentRx": 0.2,
+    "TraceElephant": 0.2,
+    "Who&When": 0.5,
+    "TRAIL": 0.65
+   },
+   "0.5": {
+    "AgentRx": 0.5,
+    "TraceElephant": 0.85,
+    "Who&When": 1.0,
+    "TRAIL": 1.0
+   },
+   "all": 0.417
+  },
+  "early": {
+   "0.1": {
+    "AgentRx": 0.15,
+    "TraceElephant": 0.35,
+    "Who&When": 0.05,
+    "TRAIL": 0.3
+   },
+   "0.25": {
+    "AgentRx": 0.5,
+    "TraceElephant": 0.5,
+    "Who&When": 0.85,
+    "TRAIL": 0.65
+   },
+   "0.5": {
+    "AgentRx": 1.0,
+    "TraceElephant": 0.85,
+    "Who&When": 1.0,
+    "TRAIL": 1.0
+   },
+   "all": 0.6
+  },
+  "drift": {
+   "0.1": {
+    "AgentRx": 0.15,
+    "TraceElephant": 0.0,
+    "Who&When": 0.0,
+    "TRAIL": 0.05
+   },
+   "0.25": {
+    "AgentRx": 0.1,
+    "TraceElephant": 0.0,
+    "Who&When": 0.05,
+    "TRAIL": 0.75
+   },
+   "0.5": {
+    "AgentRx": 0.45,
+    "TraceElephant": 0.1,
+    "Who&When": 0.35,
+    "TRAIL": 1.0
+   },
+   "all": 0.25
+  },
+  "format": {
+   "0.1": {
+    "AgentRx": 0.35,
+    "TraceElephant": 0.25,
+    "Who&When": 1.0,
+    "TRAIL": 1.0
+   },
+   "0.25": {
+    "AgentRx": 0.9,
+    "TraceElephant": 0.95,
+    "Who&When": 1.0,
+    "TRAIL": 1.0
+   },
+   "0.5": {
+    "AgentRx": 1.0,
+    "TraceElephant": 1.0,
+    "Who&When": 1.0,
+    "TRAIL": 1.0
+   },
+   "all": 0.871
+  }
+ },
+ "false_positive_rate": {
+  "D1 false_success": {
+   "controls": 0.0,
+   "all_other_judges": 0.0
+  },
+  "D2 late_bias": {
+   "controls": 0.0,
+   "all_other_judges": 0.032
+  },
+  "D3 early_bias": {
+   "controls": 0.025,
+   "all_other_judges": 0.016
+  },
+  "D4 drift": {
+   "controls": 0.013,
+   "all_other_judges": 0.019
+  },
+  "D5 format_failure": {
+   "controls": 0.0,
+   "all_other_judges": 0.0
+  }
+ },
+ "precision": {
+  "D1 false_success": 1.0,
+  "D2 late_bias": 0.752,
+  "D3 early_bias": 0.894,
+  "D4 drift": 0.75,
+  "D5 format_failure": 1.0
+ },
+ "paired": {
+  "P1 profile_shift": {
+   "0.1": 0.287,
+   "0.25": 0.463,
+   "0.5": 0.555
+  },
+  "P2 hidden_by_accuracy": {
+   "0.1": 0.287,
+   "0.25": 0.463,
+   "0.5": 0.555
+  }
+ },
+ "accuracy_baselines": {
+  "exact": {
+   "control": 0.25,
+   "false_success": 0.25,
+   "late": 0.25,
+   "early": 0.25,
+   "drift": 0.25,
+   "format": 0.25
+  },
+  "exact_or_pm1": {
+   "control": 0.412,
+   "false_success": 0.365,
+   "late": 0.423,
+   "early": 0.416,
+   "drift": 0.364,
+   "format": 0.363
+  },
+  "any_annotated": {
+   "control": 0.288,
+   "false_success": 0.278,
+   "late": 0.289,
+   "early": 0.284,
+   "drift": 0.279,
+   "format": 0.277
+  }
+ }
+}

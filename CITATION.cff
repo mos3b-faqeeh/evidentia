@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite this repository."
+title: "Who Judges the Judge? Evidentia and the Fabricated Attributions of LLM Judges of Agent Failures"
+authors:
+  - family-names: Alfaqeeh
+    given-names: Mosab
+year: 2026
+repository-code: "https://github.com/mos3b-faqeeh/equal-accuracy-not-equal-judgment"
+license: MIT

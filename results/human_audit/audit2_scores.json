@@ -1,0 +1,34 @@
+{
+ "n": 40,
+ "results": {
+  "consensus": {
+   "agree3": 0.5,
+   "kappa3": 0.29,
+   "agree_bin": 0.82,
+   "kappa_bin": 0.64
+  },
+  "coder1_gpt41": {
+   "agree3": 0.53,
+   "kappa3": 0.28,
+   "agree_bin": 0.8,
+   "kappa_bin": 0.59
+  },
+  "coder2_gpt4o": {
+   "agree3": 0.65,
+   "kappa3": 0.43,
+   "agree_bin": 0.88,
+   "kappa_bin": 0.75
+  }
+ },
+ "confusion": {
+  "yes->yes": 12,
+  "yes->ambiguous": 0,
+  "yes->no": 0,
+  "ambiguous->yes": 3,
+  "ambiguous->ambiguous": 0,
+  "ambiguous->no": 13,
+  "no->yes": 4,
+  "no->ambiguous": 0,
+  "no->no": 8
+ }
+}

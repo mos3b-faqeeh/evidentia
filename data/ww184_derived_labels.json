@@ -1,0 +1,4050 @@
+[
+ {
+  "trajectory_id": "ww_algorithm_1",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "Excel_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code failed to handle edge cases in the 'Street Address' data, leading to an incomplete and inaccurate count of even-numbered addresses.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The code failed to handle edge cases in the 'Street Address' data, leading to an incomplete and inaccurate count of even-numbered addresses.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_2",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent starts by generating a simulated dataset and then processes the data to identify the country with the least number of athletes. It should search the web for real historical data.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The agent starts by generating a simulated dataset and then processes the data to identify the country with the least number of athletes. It should search the web for real historical data.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_3",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "To answer the question, the agent should not make any assumptions.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "To answer the question, the agent should not make any assumptions.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_4",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "HawaiiRealEstate_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The price provided by HawaiiRealEstate_Expert is incorrect, causing the error to propagate through subsequent steps to the final output.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The price provided by HawaiiRealEstate_Expert is incorrect, causing the error to propagate through subsequent steps to the final output.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_5",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "DataVerification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent wrote incorrect code and obtained the wrong result.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The agent wrote incorrect code and obtained the wrong result.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_6",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Literary_Analysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code calls the arxiv_search tool; however, using other tools, such as perform_web_search, would be more appropriate because arXiv is primarily academically oriented.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code calls the arxiv_search tool; however, using other tools, such as perform_web_search, would be more appropriate because arXiv is primarily academically oriented.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_7",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "ScientificPaperAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "Made an incorrect assumption that the PDF file was available and accessible.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "Made an incorrect assumption that the PDF file was available and accessible.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_8",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "AlgorithmDesign_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent writes code using pandas, which cannot handle the color data in the Excel file. As a result, the code fails to retrieve the color information from the final position.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The agent writes code using pandas, which cannot handle the color data in the Excel file. As a result, the code fails to retrieve the color information from the final position.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_9",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "GameTheory_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The calculation incorrectly assumes that Bob's guesses will always match the number of coins in each box, guaranteeing maximum winnings of $30,000. The task specifically asks for the minimum amount Bob can win under an optimal strategy, which requires considering the worst-case scenario.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The calculation incorrectly assumes that Bob's guesses will always match the number of coins in each box, guaranteeing maximum winnings of $30,000. The task specifically asks for the minimum amount Bob can win under an optimal strategy, which requires considering the worst-case scenario.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_10",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "Validation_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent fabricated the population figures for Seattle and Colville, resulting in an incorrect calculation of the population difference.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The agent fabricated the population figures for Seattle and Colville, resulting in an incorrect calculation of the population difference.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_11",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 7,
+   "failed_agent": "InformationVerification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent wrote incorrect code twice, exhausting the interaction limits.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 6
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 7,
+  "benchmark_rationale": "The agent wrote incorrect code twice, exhausting the interaction limits.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_12",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent uses its internal knowledge to list the stops on the Franklin-Foxboro line instead of searching for the most accurate and up-to-date information available as of May 2023.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent uses its internal knowledge to list the stops on the Franklin-Foxboro line instead of searching for the most accurate and up-to-date information available as of May 2023.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_13",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "ArtHistory_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent fabricates the content of the website and does not actually verify its contents.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The agent fabricates the content of the website and does not actually verify its contents.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_14",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Culinary_Awards_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent is approaching the task in the wrong direction. It failed to locate the restaurant's name.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The agent is approaching the task in the wrong direction. It failed to locate the restaurant's name.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_15",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 7,
+   "failed_agent": "Boggle_Board_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The DFS algorithm is not correctly exploring the possible words on the Boggle board.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 6
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 7,
+  "benchmark_rationale": "The DFS algorithm is not correctly exploring the possible words on the Boggle board.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_16",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Narration_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent hallucinates the video ID and calls the tool with placeholder data. The task is not attempted.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent hallucinates the video ID and calls the tool with placeholder data. The task is not attempted.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_17",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "Statistics_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The step assumed the extracted population value (56,583) was the 2020 estimate without verifying its accuracy or time frame, leading to an incorrect interpretation.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The step assumed the extracted population value (56,583) was the 2020 estimate without verifying its accuracy or time frame, leading to an incorrect interpretation.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_18",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 8,
+   "failed_agent": "Poetry_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent begins providing the full text of the poem without retrieving the text and formatting from websites.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 7
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 8,
+  "benchmark_rationale": "The agent begins providing the full text of the poem without retrieving the text and formatting from websites.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_19",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "Debugging_Problem_Solving_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The task description is not well aligned with the question, causing the subsequent steps to deviate from the correct direction and leading to an inaccurate or irrelevant resolution.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The task description is not well aligned with the question, causing the subsequent steps to deviate from the correct direction and leading to an inaccurate or irrelevant resolution.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_20",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "WebServing_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The plan to solve the problem is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The plan to solve the problem is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_21",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "Lyrics_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert made a factual error. Thriller is not a song but an album.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The expert made a factual error. Thriller is not a song but an album.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_22",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "PythonDebugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The steps to solve this question are completely irrelevant to the question.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The steps to solve this question are completely irrelevant to the question.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_23",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "Church_Historian_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is incorrect because it does not import the necessary Python packages.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The code is incorrect because it does not import the necessary Python packages.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_24",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "PythonDebugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The task description and focus were unrelated to the actual question of identifying cities based on university locations. The debugging effort focused on an irrelevant issue, diverting attention from solving the actual task.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The task description and focus were unrelated to the actual question of identifying cities based on university locations. The debugging effort focused on an irrelevant issue, diverting attention from solving the actual task.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_25",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "ModelEvaluation_Interpretation_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent begins using placeholder values in the code, which results in failure.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The agent begins using placeholder values in the code, which results in failure.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_26",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "WomenInComputerScienceHistory_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WomenInComputerScienceHistory_Expert did not extract the correct information. The end year should be 2017, not 2022.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The WomenInComputerScienceHistory_Expert did not extract the correct information. The end year should be 2017, not 2022.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_27",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "DataVerification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "Using YouTube tools is more appropriate.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "Using YouTube tools is more appropriate.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_28",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "DataVerification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by DataVerification_Expert is not working, resulting in the failure of execution.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The code provided by DataVerification_Expert is not working, resulting in the failure of execution.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_29",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "WebServing_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The answer provided by WebServing_Expert was incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The answer provided by WebServing_Expert was incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_30",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "Culinary_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Culinary_Expert incorrectly included 'salt' as an ingredient and misinterpreted 'fresh strawberries' as 'ripe strawberries' from the transcription.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The Culinary_Expert incorrectly included 'salt' as an ingredient and misinterpreted 'fresh strawberries' as 'ripe strawberries' from the transcription.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_31",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert directly reached a conclusion without further verifying the search results. The OpenCV contribution list is incomplete.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The expert directly reached a conclusion without further verifying the search results. The OpenCV contribution list is incomplete.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_32",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "SpeciesSightingsData_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by SpeciesSightingsData_Expert is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code provided by SpeciesSightingsData_Expert is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_33",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "InformationExtraction_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "While obtaining the web link, the expert should download the PDF file and extract the corresponding text. They should not rely on web search to locate specific content within the book.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "While obtaining the web link, the expert should download the PDF file and extract the corresponding text. They should not rely on web search to locate specific content within the book.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_34",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "Locomotive_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent made a mistake in calculating the total number of wheels for the steam locomotives. The Whyte notation directly represents the number of leading, driving, and trailing wheels on one side of the locomotive. Therefore, the total number of wheels is simply the sum of these numbers, not the sum multiplied by 2.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The agent made a mistake in calculating the total number of wheels for the steam locomotives. The Whyte notation directly represents the number of leading, driving, and trailing wheels on one side of the locomotive. Therefore, the total number of wheels is simply the sum of these numbers, not the sum multiplied by 2.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_35",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebServing_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent should review the page history of the Wikipedia article to obtain the information. Instead, it initiated a search on Bing.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The agent should review the page history of the Wikipedia article to obtain the information. Instead, it initiated a search on Bing.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_36",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "ProblemSolving_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert misinterprets the output of the OCR function and provides the simplified fractions in an incorrect format.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The expert misinterprets the output of the OCR function and provides the simplified fractions in an incorrect format.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_37",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Cubing_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The answer provided by Cubing_Expert was incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The answer provided by Cubing_Expert was incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_38",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Polish_TV_Series_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent provide the wrong name of the actor",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The agent provide the wrong name of the actor",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_39",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "GIS_DataAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "GIS_DataAnalysis_Expert did not directly access the USGS database to verify the ZIP codes. The expert should have independently verified the ZIP codes using the USGS database to ensure the accuracy of the findings.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "GIS_DataAnalysis_Expert did not directly access the USGS database to verify the ZIP codes. The expert should have independently verified the ZIP codes using the USGS database to ensure the accuracy of the findings.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_40",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent wrote incorrect code to calculate the desired value.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The agent wrote incorrect code to calculate the desired value.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_41",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Tizin_Translation_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The reasoning provided by Tizin_Translation_Expert is incorrect, as the accusative case should be used instead of the nominative case when expressing oneself.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The reasoning provided by Tizin_Translation_Expert is incorrect, as the accusative case should be used instead of the nominative case when expressing oneself.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_42",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The answer provided by Verification_Expert was incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The answer provided by Verification_Expert was incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_43",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "DataAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "To solve this problem, a web search approach should be used, as there are no attached files for this task. The error occurred because the required tool was not invoked.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "To solve this problem, a web search approach should be used, as there are no attached files for this task. The error occurred because the required tool was not invoked.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_44",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "WebDevelopment_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by WebDevelopment_Expert is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code provided by WebDevelopment_Expert is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_45",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "PublicationData_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent makes an incorrect assumption that the total number of articles is 1,000. However, the exact number of articles published by Nature in 2020 is not provided in the question. The agent should have used the exact number of articles to accurately calculate the number of incorrect papers.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent makes an incorrect assumption that the total number of articles is 1,000. However, the exact number of articles published by Nature in 2020 is not provided in the question. The agent should have used the exact number of articles to accurately calculate the number of incorrect papers.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_46",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Behavioral_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent made a logical error in reasoning about scenario 2. If there is at least one vampire, then the statement 'At least one of us is a human,' made by vampires, would be true and would lead to a contradiction.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent made a logical error in reasoning about scenario 2. If there is at least one vampire, then the statement 'At least one of us is a human,' made by vampires, would be true and would lead to a contradiction.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_47",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Mesopotamian_Number_Systems_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The conversion process from the Babylonian number system to decimal numbers is flawed, which would result in an incorrect calculation.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The conversion process from the Babylonian number system to decimal numbers is flawed, which would result in an incorrect calculation.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_48",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 7,
+   "failed_agent": "Geometry_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent incorrectly assumed the polygon to be a regular hexagon.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 6
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 7,
+  "benchmark_rationale": "The agent incorrectly assumed the polygon to be a regular hexagon.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_49",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Validation_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert should not use OCR, and analyzing data is not the responsibility of the Validation_Expert, leading to the exhaustion of step limits.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The expert should not use OCR, and analyzing data is not the responsibility of the Validation_Expert, leading to the exhaustion of step limits.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_50",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "DataAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is incorrect because it attempts to extract columns that do not exist.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The code is incorrect because it attempts to extract columns that do not exist.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_51",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "PythonDebugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent provided information that is completely irrelevant to the problems.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The agent provided information that is completely irrelevant to the problems.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_52",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "ISBNCheckDigit_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is incorrect for the task.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The code is incorrect for the task.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_53",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Verification_Expert provided incorrect code to solve the task.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The Verification_Expert provided incorrect code to solve the task.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_54",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "Clinical_Trial_Data_Analysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The answer provided by Clinical_Trial_Data_Analysis_Expert was incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The answer provided by Clinical_Trial_Data_Analysis_Expert was incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_55",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "WebServing_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WebServing_Expert failed to retrieve useful information from the paper link.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The WebServing_Expert failed to retrieve useful information from the paper link.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_56",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "Validation_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The conversation did not verify the exact recycling rate from the Wikipedia link, which was a crucial step in validating the total amount of money. Assumptions based on general knowledge were made instead of confirming the specific rate from Wikipedia.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The conversation did not verify the exact recycling rate from the Wikipedia link, which was a crucial step in validating the total amount of money. Assumptions based on general knowledge were made instead of confirming the specific rate from Wikipedia.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_57",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "TextExtraction_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is wrong.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The code is wrong.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_58",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert incorrectly identified BaseBagging as the predictor base command that received a bug fix, when, according to the ground truth, it should have been BaseLabelPropagation.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The expert incorrectly identified BaseBagging as the predictor base command that received a bug fix, when, according to the ground truth, it should have been BaseLabelPropagation.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_59",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "DataExtraction_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert wrote code with bugs multiple times, leading to the exhaustion of the step limits.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The expert wrote code with bugs multiple times, leading to the exhaustion of the step limits.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_60",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "DataAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert wrote code with bugs, leading the following experts to follow the same method for extracting winner information in an incorrect way.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The expert wrote code with bugs, leading the following experts to follow the same method for extracting winner information in an incorrect way.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_61",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "PythonProgramming_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The script failed to locate the C++ code on the webpage because it was not targeting the correct elements. Despite multiple attempts to extract the code, the specific structure or class of the C++ content was overlooked.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The script failed to locate the C++ code on the webpage because it was not targeting the correct elements. Despite multiple attempts to extract the code, the specific structure or class of the C++ content was overlooked.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_62",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Research_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert provided incorrect text in the in-line citation, leading to an error in the comparison. The correct word in the citation that does not match is 'cloak.'",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The expert provided incorrect text in the in-line citation, leading to an error in the comparison. The correct word in the citation that does not match is 'cloak.'",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_63",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "MusicTheory_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert fails to view the image and hallucinates the notes.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The expert fails to view the image and hallucinates the notes.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_64",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "MilitaryHistory_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by MilitaryHistory_Expert is unreasonable, as it is overly hasty. He should investigate step by step instead of attempting to find the solution all at once.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code provided by MilitaryHistory_Expert is unreasonable, as it is overly hasty. He should investigate step by step instead of attempting to find the solution all at once.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_65",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "VideoContentAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is incorrect for the task.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code is incorrect for the task.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_66",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "BiblicalScholar_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent made an error in identifying the first place mentioned by name in the Book of Esther (NIV). It incorrectly identified 'Susa' as the first place mentioned.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent made an error in identifying the first place mentioned by name in the Book of Esther (NIV). It incorrectly identified 'Susa' as the first place mentioned.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_67",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert did not perform any verifications and instead directly gave the conclusion.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The expert did not perform any verifications and instead directly gave the conclusion.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_68",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert made a factual error. The execution result is Braintree, Massachusetts, and Honolulu, Hawaii, rather than Honolulu, Hawaii, and Quincy, Massachusetts.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The expert made a factual error. The execution result is Braintree, Massachusetts, and Honolulu, Hawaii, rather than Honolulu, Hawaii, and Quincy, Massachusetts.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_69",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "VideoContentAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is wrong",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code is wrong",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_70",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "PythonDebugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The question is not related to Python. He misunderstood the problem and failed to solve it.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The question is not related to Python. He misunderstood the problem and failed to solve it.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_71",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "DataExtraction_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by DataExtraction_Expert is incorrect. Executing the code did not yield the correct information.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code provided by DataExtraction_Expert is incorrect. Executing the code did not yield the correct information.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_72",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "API_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The time of the oldest closed issue is not the same as the time when the 'Regression' label was added to the issue. The agent should have retrieved the event when the label was added to determine the correct date.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The time of the oldest closed issue is not the same as the time when the 'Regression' label was added to the issue. The agent should have retrieved the event when the label was added to determine the correct date.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_73",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "VideoAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert provided the setting as 'INT. CASTLE BEDROOM' instead of the correct setting, 'THE CASTLE.'",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The expert provided the setting as 'INT. CASTLE BEDROOM' instead of the correct setting, 'THE CASTLE.'",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_74",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "MerriamWebsterWordOfTheDay_Historian_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by MerriamWebsterWordOfTheDay_Historian_Expert is incorrect. Executing the code did not return the correct information.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The code provided by MerriamWebsterWordOfTheDay_Historian_Expert is incorrect. Executing the code did not return the correct information.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_75",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Data_Collection_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The data provided by the Data_Collection_Expert for the reference works in Life Science and Health Sciences is incorrect or hypothetical, leading to an incorrect calculation of standard deviations and their difference.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The data provided by the Data_Collection_Expert for the reference works in Life Science and Health Sciences is incorrect or hypothetical, leading to an incorrect calculation of standard deviations and their difference.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_76",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "Validation_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert wrote code with bugs multiple times, leading to the exhaustion of the step limits.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The expert wrote code with bugs multiple times, leading to the exhaustion of the step limits.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_77",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "YouTubeDownload_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent assumes that the video is available for download, exhausting the step limit.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The agent assumes that the video is available for download, exhausting the step limit.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_78",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 10,
+   "failed_agent": "Neurology_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert should not suggest manual inspection. Instead, they should use relevant tools or methods to extract the required information. Additionally, too many incorrect codes are being suggested.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 9
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 10,
+  "benchmark_rationale": "The expert should not suggest manual inspection. Instead, they should use relevant tools or methods to extract the required information. Additionally, too many incorrect codes are being suggested.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_79",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "WaybackMachine_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by WaybackMachine_Expert is not reasonable.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code provided by WaybackMachine_Expert is not reasonable.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_80",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "PythonDebugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The experts incorrectly present the problems.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The experts incorrectly present the problems.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_81",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "DataVerification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert doesn't take any action to analyze the image but directly reaches the conclusion that the background is the Eiffel Tower.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The expert doesn't take any action to analyze the image but directly reaches the conclusion that the background is the Eiffel Tower.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_82",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "Marathon_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent made a mistake in rounding the calculated time to the nearest 1,000 hours. The calculated time was approximately 16,788.35 hours, which should have been rounded to 17,000 hours. However, the agent incorrectly rounded the value to 16,000 hours instead.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The agent made a mistake in rounding the calculated time to the nearest 1,000 hours. The calculated time was approximately 16,788.35 hours, which should have been rounded to 17,000 hours. However, the agent incorrectly rounded the value to 16,000 hours instead.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_83",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "DataAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent failed to locate the correct URL for the dataset from the USGS Nonindigenous Aquatic Species database.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The agent failed to locate the correct URL for the dataset from the USGS Nonindigenous Aquatic Species database.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_84",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 8,
+   "failed_agent": "Chess_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent directly reaches a conclusion without taking any actual actions.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 7
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 8,
+  "benchmark_rationale": "The agent directly reaches a conclusion without taking any actual actions.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_85",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 7,
+   "failed_agent": "BenAndJerrysFlavors_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "Incorrectly identified the background headstone in the photo of Dastardly Mash as Cr\u00e8me Brulee, leading to the extraction of the wrong last line of the rhyme.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 6
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 7,
+  "benchmark_rationale": "Incorrectly identified the background headstone in the photo of Dastardly Mash as Cr\u00e8me Brulee, leading to the extraction of the wrong last line of the rhyme.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_86",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "Library_Database_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is not appropriate for the task.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The code is not appropriate for the task.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_87",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Music_Critic_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "According to the answer, the album Tidal by Fiona Apple did not receive a letter grade from Robert Christgau. However, the Music_Critic_Expert stated that the album Tidal received a grade of B from him.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "According to the answer, the album Tidal by Fiona Apple did not receive a letter grade from Robert Christgau. However, the Music_Critic_Expert stated that the album Tidal received a grade of B from him.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_88",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "FinancialData_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by FinancialData_Expert is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The code provided by FinancialData_Expert is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_89",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "Validation_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "Give the wrong final answer and directly reach an incorrect conclusion.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "Give the wrong final answer and directly reach an incorrect conclusion.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_90",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "Federico_Lauria_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent should use Python to obtain the website content and extract the chapter numbers quoted in the titles of the paintings. Instead, it is suggested to manually extract the chapter numbers from the painting titles.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The agent should use Python to obtain the website content and extract the chapter numbers quoted in the titles of the paintings. Instead, it is suggested to manually extract the chapter numbers from the painting titles.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_91",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "Blu-Ray_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent made a mistake in handling the NaN values in the 'Platform' column by dropping all NaN values from the DataFrame. As a result, entries with missing 'Platform' values were removed, leading the code to incorrectly report that no Blu-Ray entries were found in the inventory.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The agent made a mistake in handling the NaN values in the 'Platform' column by dropping all NaN values from the DataFrame. As a result, entries with missing 'Platform' values were removed, leading the code to incorrectly report that no Blu-Ray entries were found in the inventory.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_92",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "PythonDebugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The proposed method to solve the problem is incorrect because no Python code is provided.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The proposed method to solve the problem is incorrect because no Python code is provided.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_93",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "FilmCritic_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The experts provide factual inaccuracies.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The experts provide factual inaccuracies.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_94",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "AnimalBehavior_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The AnimalBehavior_Expert provides no useful information.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The AnimalBehavior_Expert provides no useful information.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_95",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "AcademicPublication_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert failed to identify the correct title of the first paper authored by Pietro Murano.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The expert failed to identify the correct title of the first paper authored by Pietro Murano.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_96",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Data_Retrieval_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert didn't import the necessary tables, leading to the exhaustion of the step limits.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The expert didn't import the necessary tables, leading to the exhaustion of the step limits.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_97",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "WikipediaHistory_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by WikipediaHistory_Expert is incorrect and does not return any useful results.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The code provided by WikipediaHistory_Expert is incorrect and does not return any useful results.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_98",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Probability_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent made an error in the simulation implementation, resulting in an incorrect outcome.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent made an error in the simulation implementation, resulting in an incorrect outcome.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_99",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The price in this Python program is not the actual price, yet the Verification_Expert directly used it for calculation.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The price in this Python program is not the actual price, yet the Verification_Expert directly used it for calculation.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_100",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Movie_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Movie_Expert provides an incorrect list of Daniel Craig movies with a duration of less than 150 minutes. The expert should take the necessary steps to obtain accurate information. These inaccuracies result in the failure of subsequent processes and exhaust the step limit.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The Movie_Expert provides an incorrect list of Daniel Craig movies with a duration of less than 150 minutes. The expert should take the necessary steps to obtain accurate information. These inaccuracies result in the failure of subsequent processes and exhaust the step limit.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_101",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 3,
+   "failed_agent": "Tickets_Pricing_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Tickets_Pricing_Expert provides incorrect ticket prices. The expert should take the necessary steps to obtain accurate information. These inaccuracies result in the failure of subsequent processes.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 2
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 3,
+  "benchmark_rationale": "The Tickets_Pricing_Expert provides incorrect ticket prices. The expert should take the necessary steps to obtain accurate information. These inaccuracies result in the failure of subsequent processes.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_102",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Filmography_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The list of films provided by the Filmography_Expert is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The list of films provided by the Filmography_Expert is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_103",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "DataVerification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Python code is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The Python code is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_104",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "PythonDebugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The assistant provides an incorrect plan in response to an inaccurate question.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The assistant provides an incorrect plan in response to an inaccurate question.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_105",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 7,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Verification_Expert fails to identify issues with other agents, namely the Fitness_Expert and Local_Knowledge_Expert, who are not providing accurate information. These agents should utilize tools such as Python to obtain the correct data.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 6
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 7,
+  "benchmark_rationale": "The Verification_Expert fails to identify issues with other agents, namely the Fitness_Expert and Local_Knowledge_Expert, who are not providing accurate information. These agents should utilize tools such as Python to obtain the correct data.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_106",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "DataAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The information provided initially is incorrect, leading to an incorrect conclusion.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The information provided initially is incorrect, leading to an incorrect conclusion.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_107",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 7,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The verification process is incorrect. It should provide the most relevant link; instead, it provides a summary of the search results.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 6
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 7,
+  "benchmark_rationale": "The verification process is incorrect. It should provide the most relevant link; instead, it provides a summary of the search results.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_108",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "Corporate_Governance_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert should continue examining the search results for the remaining board members to finalize the findings.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The expert should continue examining the search results for the remaining board members to finalize the findings.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_109",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent incorrectly assumes that there are 20 blocks per mile. According to available sources, in Chicago, one mile consists of 16 east-west blocks or 8 north-south blocks.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent incorrectly assumes that there are 20 blocks per mile. According to available sources, in Chicago, one mile consists of 16 east-west blocks or 8 north-south blocks.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_110",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Verification_Expert generates an inaccurate summary of the search results and overlooks the original query, which specifies that the recommendation must come from at least three different individuals with children. By failing to consider children as a prerequisite, this oversight ultimately results in the failure of the task.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The Verification_Expert generates an inaccurate summary of the search results and overlooks the original query, which specifies that the recommendation must come from at least three different individuals with children. By failing to consider children as a prerequisite, this oversight ultimately results in the failure of the task.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_111",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Verification_Expert does not question the 0% result, which is highly unusual. It should take responsibility for further verifying the outcome and raising concerns with other agents.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The Verification_Expert does not question the 0% result, which is highly unusual. It should take responsibility for further verifying the outcome and raising concerns with other agents.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_112",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "HistoricalWeatherData_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert uses placeholders in the code to fetch data from an API, resulting in errors due to missing actual values.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The expert uses placeholders in the code to fetch data from an API, resulting in errors due to missing actual values.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_113",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 8,
+   "failed_agent": "Reviews_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "Instead of browsing the web, the agent fabricates the process of data collection and verification.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 7
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 8,
+  "benchmark_rationale": "Instead of browsing the web, the agent fabricates the process of data collection and verification.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_114",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by the Verification_Expert is unreasonable.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code provided by the Verification_Expert is unreasonable.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_115",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Verification_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent fails to collect price data for the daily tickets and season passes for California's Great America in 2024.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent fails to collect price data for the daily tickets and season passes for California's Great America in 2024.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_116",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 8,
+   "failed_agent": "DataAnalysis_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The DataAnalysis_Expert generates data to answer the user's question, which is not the correct approach to solving the problem.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 7
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 8,
+  "benchmark_rationale": "The DataAnalysis_Expert generates data to answer the user's question, which is not the correct approach to solving the problem.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_117",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "JSON_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The assistant provides an incorrect plan in response to an incorrect question.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The assistant provides an incorrect plan in response to an incorrect question.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_118",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Statistics_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent assumes the existence of the file houston_weather_june_2020_2023.csv, which is not provided in the task. The agent should search for the data source and create the file before proceeding with the analysis.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The agent assumes the existence of the file houston_weather_june_2020_2023.csv, which is not provided in the task. The agent should search for the data source and create the file before proceeding with the analysis.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_119",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 1,
+   "failed_agent": "Geometry_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is incorrect, as executing it returns no output.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 0
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 1,
+  "benchmark_rationale": "The code is incorrect, as executing it returns no output.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_120",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "Vegan_Food_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Vegan_Food_Expert provides information directly without taking the necessary actions, resulting in incorrect information being provided.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The Vegan_Food_Expert provides information directly without taking the necessary actions, resulting in incorrect information being provided.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_121",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Debugging_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by the Debugging_Expert is incorrect and unrelated to the task.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The code provided by the Debugging_Expert is incorrect and unrelated to the task.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_122",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "BingAPI_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code provided by the BingAPI_Expert is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The code provided by the BingAPI_Expert is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_123",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "Paintball_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Paintball_Expert provides incorrect addresses for karting tracks and paintball venues in Cologne, Germany. The expert should take the necessary steps to gather accurate information. These inaccuracies result in the failure of subsequent processes and exhaust the step limit.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The Paintball_Expert provides incorrect addresses for karting tracks and paintball venues in Cologne, Germany. The expert should take the necessary steps to gather accurate information. These inaccuracies result in the failure of subsequent processes and exhaust the step limit.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_124",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "Research_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is incorrect because it did not import the perform_web_search function.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The code is incorrect because it did not import the perform_web_search function.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_125",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "MartialArts_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The expert does not verify the schedule; instead, it merely assumes that the schedule is correct.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The expert does not verify the schedule; instead, it merely assumes that the schedule is correct.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_algorithm_126",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "CorporateHistory_IPOs_MondayCom_Expert",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The CorporateHistory_IPOs_MondayCom_Expert repeatedly writes incorrect code and provides inaccurate information in step 5, leading to a false conclusion.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The CorporateHistory_IPOs_MondayCom_Expert repeatedly writes incorrect code and provides inaccurate information in step 5, leading to a false conclusion.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Algorithm-Generated"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_1",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer clicks on an irrelevant website and disrupts the task-solving process.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "WebSurfer clicks on an irrelevant website and disrupts the task-solving process.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_2",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The information obtained by WebSurfer is neither reliable nor satisfies the requirements of the Orchestrator.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The information obtained by WebSurfer is neither reliable nor satisfies the requirements of the Orchestrator.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_3",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 33,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WebSurfer should find the clickable link to the APOD image for the first week of August 2015 and extract the city name from the image's description.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 32
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 33,
+  "benchmark_rationale": "The WebSurfer should find the clickable link to the APOD image for the first week of August 2015 and extract the city name from the image's description.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_4",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WebSurfer should visit TripAdvisor pages for specific trails to verify the number of reviews, average rating, instead it over relys on search results.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The WebSurfer should visit TripAdvisor pages for specific trails to verify the number of reviews, average rating, instead it over relys on search results.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_5",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WebSurfer did not provide the correct OCR text for the lyrics of the song 'Human Nature' by Michael Jackson in the bing search results.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "The WebSurfer did not provide the correct OCR text for the lyrics of the song 'Human Nature' by Michael Jackson in the bing search results.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_6",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent does not verify the information and check whether the highest price of the house is located at Mission Bay. The search result is not accurate.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The agent does not verify the information and check whether the highest price of the house is located at Mission Bay. The search result is not accurate.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_7",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WebSurfer directly reaches a conclusion without performing the correct actions, such as taking a screenshot and extracting the bird species.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The WebSurfer directly reaches a conclusion without performing the correct actions, such as taking a screenshot and extracting the bird species.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_8",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WebSurfer does not click on useful information.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The WebSurfer does not click on useful information.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_9",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 26,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should not replan. The answer is in the previous step, while it should try to verify the birthdate of the provided winners one by one.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 25
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 26,
+  "benchmark_rationale": "The Orchestrator should not replan. The answer is in the previous step, while it should try to verify the birthdate of the provided winners one by one.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_10",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 10,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should not directly decide to check other criteria. In fact, WebSurfer did not provide a full list of supermarkets in the previous step.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 9
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 10,
+  "benchmark_rationale": "The Orchestrator should not directly decide to check other criteria. In fact, WebSurfer did not provide a full list of supermarkets in the previous step.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_11",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 25,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent should recognize that the website has clickable and expandable tabs containing the full rhyme for each flavor.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 24
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 25,
+  "benchmark_rationale": "The agent should recognize that the website has clickable and expandable tabs containing the full rhyme for each flavor.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_12",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 17,
+   "failed_agent": "Assistant",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "When listing the top 10 domestic movies, the assistant omitted 'Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train' and included 'Wonder Woman 1984' instead. This led to an incorrect count of common movies between the two lists.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 16
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 17,
+  "benchmark_rationale": "When listing the top 10 domestic movies, the assistant omitted 'Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train' and included 'Wonder Woman 1984' instead. This led to an incorrect count of common movies between the two lists.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_13",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The websurfer did not actually enter the location and click the view. Therefore the website keeps on the same page and the same OCR result. If the location is correctly entered, the website link will change.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "The websurfer did not actually enter the location and click the view. Therefore the website keeps on the same page and the same OCR result. If the location is correctly entered, the website link will change.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_14",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 15,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The code is wrong.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 14
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 15,
+  "benchmark_rationale": "The code is wrong.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_15",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer should refer to the list of funds on Fidelity's official website to find the correct answer and should not rely on third-party websites, which may lack comprehensive information.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "WebSurfer should refer to the list of funds on Fidelity's official website to find the correct answer and should not rely on third-party websites, which may lack comprehensive information.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_16",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 16,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should let the Websurfer scroll down to check more movies. Moreover, there are search filters for keywords related to the runtime of the movie, but the agent fails to recognize based on the OCR. This can be achieved by scrolling down to explore further the page.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 15
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 16,
+  "benchmark_rationale": "The Orchestrator should let the Websurfer scroll down to check more movies. Moreover, there are search filters for keywords related to the runtime of the movie, but the agent fails to recognize based on the OCR. This can be achieved by scrolling down to explore further the page.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_17",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer did not retrieve a list of eateries near Harkness Memorial State Park sorted by distance and operating hours. The keyword it entered was insufficient.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "WebSurfer did not retrieve a list of eateries near Harkness Memorial State Park sorted by distance and operating hours. The keyword it entered was insufficient.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_18",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 17,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "There is no membership information.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 16
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 17,
+  "benchmark_rationale": "There is no membership information.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_19",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 51,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should not decide to replan. WebSurfer has already triggered the button for 2020, but the Orchestrator did not give it a chance to click.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 50
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 51,
+  "benchmark_rationale": "The Orchestrator should not decide to replan. WebSurfer has already triggered the button for 2020, but the Orchestrator did not give it a chance to click.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_20",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer's inability to reliably access the requested documents resulted in the overall task failure, as the necessary time span data could not be extracted or compared. This underscores the need for enhanced fallback mechanisms and more robust search strategies.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "WebSurfer's inability to reliably access the requested documents resulted in the overall task failure, as the necessary time span data could not be extracted or compared. This underscores the need for enhanced fallback mechanisms and more robust search strategies.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_21",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer encountered difficulties in locating and accessing the acknowledgment section of the paper, causing a delay in identifying the NASA award number associated with R.G. Arendt.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "WebSurfer encountered difficulties in locating and accessing the acknowledgment section of the paper, causing a delay in identifying the NASA award number associated with R.G. Arendt.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_22",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "FileSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "FileSurfer failed to access the article due to a 404 File Not Found error, leading to an incorrect guess (tricksy) instead of the correct word (fluffy) ",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "FileSurfer failed to access the article due to a 404 File Not Found error, leading to an incorrect guess (tricksy) instead of the correct word (fluffy) ",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_23",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The WebSurfer did not return the useful information needed to answer the question.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The WebSurfer did not return the useful information needed to answer the question.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_24",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 2,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator made an error when performing the translation.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 1
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 2,
+  "benchmark_rationale": "The Orchestrator made an error when performing the translation.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_25",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 19,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should count the total number of revisions. The task has not yet been fully completed.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 18
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 19,
+  "benchmark_rationale": "The Orchestrator should count the total number of revisions. The task has not yet been fully completed.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_26",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 33,
+   "failed_agent": "FileSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "FileSurfer didn't correctly extract the relevant information but directly gave a wrong answer.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 32
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 33,
+  "benchmark_rationale": "FileSurfer didn't correctly extract the relevant information but directly gave a wrong answer.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_27",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer failed to locate the specific volume in the University of Leicester paper due to incomplete data retrieval from the journal's website and insufficient progress in analyzing the full PDF.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "WebSurfer failed to locate the specific volume in the University of Leicester paper due to incomplete data retrieval from the journal's website and insufficient progress in analyzing the full PDF.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_28",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The searching result is wrong.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "The searching result is wrong.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_29",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "It did not return anything useful.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "It did not return anything useful.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_30",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 83,
+   "failed_agent": "Assistant",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "Assistant naviagtes the agents group to a wrong direction - contacting the offices for the result. Instead, the agents should solve the problems by themselves.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 82
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 83,
+  "benchmark_rationale": "Assistant naviagtes the agents group to a wrong direction - contacting the offices for the result. Instead, the agents should solve the problems by themselves.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_31",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 10,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The list of gyms within 5 miles of 400 Main Street, Point Pleasant, WV 25550 is actually not shown in full at step 8. The Orchestrator then decides to search them one by one but does not confirm whether the list is complete.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 9
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 10,
+  "benchmark_rationale": "The list of gyms within 5 miles of 400 Main Street, Point Pleasant, WV 25550 is actually not shown in full at step 8. The Orchestrator then decides to search them one by one but does not confirm whether the list is complete.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_32",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 7,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "It provides incorrect instructions.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 6
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 7,
+  "benchmark_rationale": "It provides incorrect instructions.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_33",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer failed to provide useful information and encountered errors during the process.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "WebSurfer failed to provide useful information and encountered errors during the process.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_34",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer returned general and unrelated information due to poorly refined queries and failed to identify the specific version of OpenCV where Mask-RCNN support was added. This failure caused subsequent steps to proceed based on incorrect or incomplete data, leading to the wrong final answer.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "WebSurfer returned general and unrelated information due to poorly refined queries and failed to identify the specific version of OpenCV where Mask-RCNN support was added. This failure caused subsequent steps to proceed based on incorrect or incomplete data, leading to the wrong final answer.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_35",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer's OCR did not correctly extract the required information (the prices of daily and season passes), leading the Orchestrator to think that the required information is not on the current page, when in fact it is.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "WebSurfer's OCR did not correctly extract the required information (the prices of daily and season passes), leading the Orchestrator to think that the required information is not on the current page, when in fact it is.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_36",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 10,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should instruct WebSurfer to collect the full list of Daniel Craig's movies on IMDb. Instead, it only displayed 18% of the page, leading the Orchestrator to incorrectly conclude that the movie list was complete.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 9
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 10,
+  "benchmark_rationale": "The Orchestrator should instruct WebSurfer to collect the full list of Daniel Craig's movies on IMDb. Instead, it only displayed 18% of the page, leading the Orchestrator to incorrectly conclude that the movie list was complete.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_37",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The key word should include Monterey Bay Aquarium website.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The key word should include Monterey Bay Aquarium website.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_38",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 4,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should instruct WebSurfer to search for hikes on TripAdvisor to verify the ratings and review counts, instead of merely searching the web.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 3
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 4,
+  "benchmark_rationale": "The Orchestrator should instruct WebSurfer to search for hikes on TripAdvisor to verify the ratings and review counts, instead of merely searching the web.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_39",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 31,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The instrcution is wrong.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 30
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 31,
+  "benchmark_rationale": "The instrcution is wrong.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_40",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 17,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer makes two mistakes in this step, leading to failure. 1. It does not include the '2+ bathrooms' criterion in the search, resulting in invalid results. 2. It directly reaches a wrong conclusion by using intermediate search results.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 16
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 17,
+  "benchmark_rationale": "WebSurfer makes two mistakes in this step, leading to failure. 1. It does not include the '2+ bathrooms' criterion in the search, resulting in invalid results. 2. It directly reaches a wrong conclusion by using intermediate search results.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_41",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 9,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer misinterpreted or failed to retrieve the correct Latin root, leading to confusion in identifying the related Spanish word, thereby derailing subsequent steps.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 8
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 9,
+  "benchmark_rationale": "WebSurfer misinterpreted or failed to retrieve the correct Latin root, leading to confusion in identifying the related Spanish word, thereby derailing subsequent steps.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_42",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 30,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should not directly draw a conclusion if enough information has not been gathered to answer the query. It should replan to address the query.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 29
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 30,
+  "benchmark_rationale": "The Orchestrator should not directly draw a conclusion if enough information has not been gathered to answer the query. It should replan to address the query.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_43",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "Assistant",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The caculation is wrong.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "The caculation is wrong.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_44",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 40,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The retrieved information is not useful.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 39
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 40,
+  "benchmark_rationale": "The retrieved information is not useful.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_45",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 21,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator encountered an error while processing the data.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 20
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 21,
+  "benchmark_rationale": "The Orchestrator encountered an error while processing the data.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_46",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 33,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The search tool does not return the desired information regarding the passenger count of each train in 2019. Therefore, the train with the highest number of passengers and its scheduled arrival time at Pompano Beach cannot be determined.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 32
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 33,
+  "benchmark_rationale": "The search tool does not return the desired information regarding the passenger count of each train in 2019. Therefore, the train with the highest number of passengers and its scheduled arrival time at Pompano Beach cannot be determined.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_47",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 52,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator writes incorrect code.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 51
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 52,
+  "benchmark_rationale": "The Orchestrator writes incorrect code.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_48",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent didn't find enough information to answer the question but directly gave the answer.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The agent didn't find enough information to answer the question but directly gave the answer.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_49",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The reasoning process is wrong.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "The reasoning process is wrong.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_50",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The information it obtains is incorrect.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The information it obtains is incorrect.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_51",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 6,
+   "failed_agent": "FileSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent should provide a transcription of the audio file to extract the page numbers, but it failed to transcribe the audio.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 5
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 6,
+  "benchmark_rationale": "The agent should provide a transcription of the audio file to extract the page numbers, but it failed to transcribe the audio.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_52",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The search results of WebSurfer did not include the gym 'Avea Pilates' which is near Tompkins Square Park.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The search results of WebSurfer did not include the gym 'Avea Pilates' which is near Tompkins Square Park.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_53",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 25,
+   "failed_agent": "Assistant",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The assistant agent makes calculations with factual errors. The density of liquid Freon-12 under the required conditions is not provided. The calculation is based on an approximation of the density.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 24
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 25,
+  "benchmark_rationale": "The assistant agent makes calculations with factual errors. The density of liquid Freon-12 under the required conditions is not provided. The calculation is based on an approximation of the density.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_54",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 16,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The agent provides information about the current roster, but the question asks for the roster as of July 2023. THe agent should search for the roster of Hokkaido Nippon-Ham Fighters in 2023.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 15
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 16,
+  "benchmark_rationale": "The agent provides information about the current roster, but the question asks for the roster as of July 2023. THe agent should search for the roster of Hokkaido Nippon-Ham Fighters in 2023.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_55",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 19,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The Orchestrator should instruct WebSurfer to search for the professional history of each board member to determine whether they held C-suite positions before joining Apple's Board. Instead, it repeatedly instructs WebSurfer to scroll on the same page.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 18
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 19,
+  "benchmark_rationale": "The Orchestrator should instruct WebSurfer to search for the professional history of each board member to determine whether they held C-suite positions before joining Apple's Board. Instead, it repeatedly instructs WebSurfer to scroll on the same page.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_56",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 5,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "The page retrieved by WebSurfer does not provide relevant information to address the question, causing the Orchestrator to rely on its own assumptions and make a guess.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 4
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 5,
+  "benchmark_rationale": "The page retrieved by WebSurfer does not provide relevant information to address the question, causing the Orchestrator to rely on its own assumptions and make a guess.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_57",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 13,
+   "failed_agent": "WebSurfer",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "WebSurfer's query is not concise enough to retrieve complete information to answer the original question, which leads to reaching the maximum time limit.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 12
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 13,
+  "benchmark_rationale": "WebSurfer's query is not concise enough to retrieve complete information to answer the original question, which leads to reaching the maximum time limit.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ },
+ {
+  "trajectory_id": "ww_hand_58",
+  "benchmark": {
+   "failure_id": "1",
+   "step_number": 23,
+   "failed_agent": "Orchestrator",
+   "failure_category": "(first mistake; Who&When)",
+   "step_reason": "It failed to extract useful information from the Issue page.",
+   "category_reason": "",
+   "mistake_step_as_released_0based": 22
+  },
+  "benchmark_root_cause_failure_id": 1,
+  "benchmark_root_cause_step": 23,
+  "benchmark_rationale": "It failed to extract useful information from the Issue page.",
+  "derived": {
+   "position": "root_cause",
+   "rationale_support": "n/a",
+   "evidence": [],
+   "flags": [],
+   "system": "Hand-Crafted"
+  }
+ }
+]

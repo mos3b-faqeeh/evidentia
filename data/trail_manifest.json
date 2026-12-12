@@ -1,0 +1,1154 @@
+[
+ {
+  "trajectory_id": "trail_gaia_041b7f9c8c76",
+  "split": "gaia",
+  "n_steps": 11,
+  "n_events": 2,
+  "chars_A": 11062,
+  "chars_B": 7689
+ },
+ {
+  "trajectory_id": "trail_gaia_4a8d094e9243",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 10458,
+  "chars_B": 7231
+ },
+ {
+  "trajectory_id": "trail_gaia_85c14ced5177",
+  "split": "gaia",
+  "n_steps": 13,
+  "n_events": 4,
+  "chars_A": 14360,
+  "chars_B": 10846
+ },
+ {
+  "trajectory_id": "trail_gaia_59365b27641e",
+  "split": "gaia",
+  "n_steps": 65,
+  "n_events": 10,
+  "chars_A": 72291,
+  "chars_B": 63233
+ },
+ {
+  "trajectory_id": "trail_gaia_08be1639c58e",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 9869,
+  "chars_B": 6783
+ },
+ {
+  "trajectory_id": "trail_gaia_d7f2f823ff4d",
+  "split": "gaia",
+  "n_steps": 13,
+  "n_events": 5,
+  "chars_A": 15476,
+  "chars_B": 11950
+ },
+ {
+  "trajectory_id": "trail_gaia_512475a321c6",
+  "split": "gaia",
+  "n_steps": 20,
+  "n_events": 3,
+  "chars_A": 22210,
+  "chars_B": 18121
+ },
+ {
+  "trajectory_id": "trail_gaia_2cb6924caac9",
+  "split": "gaia",
+  "n_steps": 42,
+  "n_events": 8,
+  "chars_A": 52012,
+  "chars_B": 45578
+ },
+ {
+  "trajectory_id": "trail_gaia_5e5dc94e0903",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 7290,
+  "chars_B": 4219
+ },
+ {
+  "trajectory_id": "trail_gaia_18efa24e637b",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 11291,
+  "chars_B": 7978
+ },
+ {
+  "trajectory_id": "trail_gaia_a32806e19bac",
+  "split": "gaia",
+  "n_steps": 37,
+  "n_events": 3,
+  "chars_A": 56303,
+  "chars_B": 50401
+ },
+ {
+  "trajectory_id": "trail_gaia_672d36d8ecc4",
+  "split": "gaia",
+  "n_steps": 18,
+  "n_events": 3,
+  "chars_A": 19392,
+  "chars_B": 15510
+ },
+ {
+  "trajectory_id": "trail_gaia_ea313eef484b",
+  "split": "gaia",
+  "n_steps": 21,
+  "n_events": 1,
+  "chars_A": 34000,
+  "chars_B": 29534
+ },
+ {
+  "trajectory_id": "trail_gaia_a4af6c6d200e",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 10847,
+  "chars_B": 7597
+ },
+ {
+  "trajectory_id": "trail_gaia_d857dc7d137d",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 1,
+  "chars_A": 12841,
+  "chars_B": 9594
+ },
+ {
+  "trajectory_id": "trail_gaia_41bbc898aa7d",
+  "split": "gaia",
+  "n_steps": 17,
+  "n_events": 4,
+  "chars_A": 20962,
+  "chars_B": 17089
+ },
+ {
+  "trajectory_id": "trail_gaia_1dd91d388cb4",
+  "split": "gaia",
+  "n_steps": 11,
+  "n_events": 2,
+  "chars_A": 13445,
+  "chars_B": 10062
+ },
+ {
+  "trajectory_id": "trail_gaia_860f9d45f2e5",
+  "split": "gaia",
+  "n_steps": 160,
+  "n_events": 8,
+  "chars_A": 231345,
+  "chars_B": 210951
+ },
+ {
+  "trajectory_id": "trail_gaia_f5a297c9b9bc",
+  "split": "gaia",
+  "n_steps": 31,
+  "n_events": 3,
+  "chars_A": 69249,
+  "chars_B": 63721
+ },
+ {
+  "trajectory_id": "trail_gaia_b241cb7deedf",
+  "split": "gaia",
+  "n_steps": 174,
+  "n_events": 6,
+  "chars_A": 275365,
+  "chars_B": 251665
+ },
+ {
+  "trajectory_id": "trail_gaia_7bf0addde339",
+  "split": "gaia",
+  "n_steps": 12,
+  "n_events": 4,
+  "chars_A": 19520,
+  "chars_B": 15731
+ },
+ {
+  "trajectory_id": "trail_gaia_4ae16319f0de",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 8288,
+  "chars_B": 5224
+ },
+ {
+  "trajectory_id": "trail_gaia_ef0207e4427f",
+  "split": "gaia",
+  "n_steps": 48,
+  "n_events": 4,
+  "chars_A": 57779,
+  "chars_B": 50679
+ },
+ {
+  "trajectory_id": "trail_gaia_5b5a35053775",
+  "split": "gaia",
+  "n_steps": 17,
+  "n_events": 3,
+  "chars_A": 28997,
+  "chars_B": 24883
+ },
+ {
+  "trajectory_id": "trail_gaia_b159cbc7eb98",
+  "split": "gaia",
+  "n_steps": 30,
+  "n_events": 6,
+  "chars_A": 33654,
+  "chars_B": 28749
+ },
+ {
+  "trajectory_id": "trail_gaia_a96c6811716c",
+  "split": "gaia",
+  "n_steps": 10,
+  "n_events": 3,
+  "chars_A": 12832,
+  "chars_B": 9474
+ },
+ {
+  "trajectory_id": "trail_gaia_dcb89b6b049d",
+  "split": "gaia",
+  "n_steps": 76,
+  "n_events": 7,
+  "chars_A": 102104,
+  "chars_B": 91849
+ },
+ {
+  "trajectory_id": "trail_gaia_96be1bf61f29",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 9108,
+  "chars_B": 6030
+ },
+ {
+  "trajectory_id": "trail_gaia_0ebe673d6464",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 7218,
+  "chars_B": 4106
+ },
+ {
+  "trajectory_id": "trail_gaia_a7017f40866d",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 13064,
+  "chars_B": 9838
+ },
+ {
+  "trajectory_id": "trail_gaia_c60ad8608dd9",
+  "split": "gaia",
+  "n_steps": 70,
+  "n_events": 4,
+  "chars_A": 96404,
+  "chars_B": 87836
+ },
+ {
+  "trajectory_id": "trail_gaia_cac8b6b2d848",
+  "split": "gaia",
+  "n_steps": 28,
+  "n_events": 5,
+  "chars_A": 59452,
+  "chars_B": 53805
+ },
+ {
+  "trajectory_id": "trail_gaia_99f6b447779b",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 13312,
+  "chars_B": 10140
+ },
+ {
+  "trajectory_id": "trail_gaia_75121379e11c",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 11322,
+  "chars_B": 8218
+ },
+ {
+  "trajectory_id": "trail_gaia_387546b0d3e8",
+  "split": "gaia",
+  "n_steps": 34,
+  "n_events": 5,
+  "chars_A": 77504,
+  "chars_B": 71091
+ },
+ {
+  "trajectory_id": "trail_gaia_25c827565101",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 10168,
+  "chars_B": 7073
+ },
+ {
+  "trajectory_id": "trail_gaia_6cc6dc35a28b",
+  "split": "gaia",
+  "n_steps": 133,
+  "n_events": 5,
+  "chars_A": 161978,
+  "chars_B": 146640
+ },
+ {
+  "trajectory_id": "trail_gaia_5f3a0a7fc572",
+  "split": "gaia",
+  "n_steps": 60,
+  "n_events": 10,
+  "chars_A": 83884,
+  "chars_B": 75626
+ },
+ {
+  "trajectory_id": "trail_gaia_2c77a8feec54",
+  "split": "gaia",
+  "n_steps": 17,
+  "n_events": 2,
+  "chars_A": 18233,
+  "chars_B": 14435
+ },
+ {
+  "trajectory_id": "trail_gaia_a99faf782e8a",
+  "split": "gaia",
+  "n_steps": 81,
+  "n_events": 10,
+  "chars_A": 101539,
+  "chars_B": 91549
+ },
+ {
+  "trajectory_id": "trail_gaia_9ec7d4a8ab8c",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 11222,
+  "chars_B": 8136
+ },
+ {
+  "trajectory_id": "trail_gaia_3637c5845140",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 1,
+  "chars_A": 12176,
+  "chars_B": 8905
+ },
+ {
+  "trajectory_id": "trail_gaia_b69bcf495161",
+  "split": "gaia",
+  "n_steps": 91,
+  "n_events": 3,
+  "chars_A": 169269,
+  "chars_B": 155022
+ },
+ {
+  "trajectory_id": "trail_gaia_ee9335fbe732",
+  "split": "gaia",
+  "n_steps": 38,
+  "n_events": 5,
+  "chars_A": 61522,
+  "chars_B": 55398
+ },
+ {
+  "trajectory_id": "trail_gaia_a041b8d88e3f",
+  "split": "gaia",
+  "n_steps": 11,
+  "n_events": 3,
+  "chars_A": 13617,
+  "chars_B": 10243
+ },
+ {
+  "trajectory_id": "trail_gaia_0140b3f657ed",
+  "split": "gaia",
+  "n_steps": 56,
+  "n_events": 7,
+  "chars_A": 66561,
+  "chars_B": 58968
+ },
+ {
+  "trajectory_id": "trail_gaia_ae345023ab5e",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 9707,
+  "chars_B": 6627
+ },
+ {
+  "trajectory_id": "trail_gaia_5a6c51d59f87",
+  "split": "gaia",
+  "n_steps": 44,
+  "n_events": 3,
+  "chars_A": 84389,
+  "chars_B": 77441
+ },
+ {
+  "trajectory_id": "trail_gaia_7ee8e8df6e8c",
+  "split": "gaia",
+  "n_steps": 11,
+  "n_events": 1,
+  "chars_A": 19367,
+  "chars_B": 15909
+ },
+ {
+  "trajectory_id": "trail_gaia_b1f9b9baefa4",
+  "split": "gaia",
+  "n_steps": 58,
+  "n_events": 12,
+  "chars_A": 84014,
+  "chars_B": 75624
+ },
+ {
+  "trajectory_id": "trail_gaia_5dc4cf8d5175",
+  "split": "gaia",
+  "n_steps": 13,
+  "n_events": 4,
+  "chars_A": 15242,
+  "chars_B": 11712
+ },
+ {
+  "trajectory_id": "trail_gaia_d277cf50c742",
+  "split": "gaia",
+  "n_steps": 28,
+  "n_events": 3,
+  "chars_A": 38004,
+  "chars_B": 33085
+ },
+ {
+  "trajectory_id": "trail_gaia_53dba4241b22",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 9127,
+  "chars_B": 6059
+ },
+ {
+  "trajectory_id": "trail_gaia_6d5b91f06e5a",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 3,
+  "chars_A": 11849,
+  "chars_B": 8585
+ },
+ {
+  "trajectory_id": "trail_gaia_88e4ce6a659d",
+  "split": "gaia",
+  "n_steps": 13,
+  "n_events": 4,
+  "chars_A": 12166,
+  "chars_B": 8668
+ },
+ {
+  "trajectory_id": "trail_gaia_14be0e98b825",
+  "split": "gaia",
+  "n_steps": 80,
+  "n_events": 5,
+  "chars_A": 94759,
+  "chars_B": 84986
+ },
+ {
+  "trajectory_id": "trail_gaia_e7d5dd0d36db",
+  "split": "gaia",
+  "n_steps": 42,
+  "n_events": 5,
+  "chars_A": 65575,
+  "chars_B": 58870
+ },
+ {
+  "trajectory_id": "trail_gaia_6f0ede30602a",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 9455,
+  "chars_B": 6376
+ },
+ {
+  "trajectory_id": "trail_gaia_eb42da715add",
+  "split": "gaia",
+  "n_steps": 22,
+  "n_events": 4,
+  "chars_A": 27609,
+  "chars_B": 23232
+ },
+ {
+  "trajectory_id": "trail_gaia_b5576ffca7ad",
+  "split": "gaia",
+  "n_steps": 33,
+  "n_events": 5,
+  "chars_A": 53925,
+  "chars_B": 47751
+ },
+ {
+  "trajectory_id": "trail_gaia_3205fa0cb213",
+  "split": "gaia",
+  "n_steps": 36,
+  "n_events": 2,
+  "chars_A": 54718,
+  "chars_B": 48983
+ },
+ {
+  "trajectory_id": "trail_gaia_1427b326e219",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 8202,
+  "chars_B": 5109
+ },
+ {
+  "trajectory_id": "trail_gaia_5ec1cd43eb8a",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 8663,
+  "chars_B": 5584
+ },
+ {
+  "trajectory_id": "trail_gaia_0242ca2533fa",
+  "split": "gaia",
+  "n_steps": 11,
+  "n_events": 2,
+  "chars_A": 12036,
+  "chars_B": 8680
+ },
+ {
+  "trajectory_id": "trail_gaia_4514626d62ed",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 11303,
+  "chars_B": 8035
+ },
+ {
+  "trajectory_id": "trail_gaia_fcdcb46c7df3",
+  "split": "gaia",
+  "n_steps": 14,
+  "n_events": 3,
+  "chars_A": 21099,
+  "chars_B": 17459
+ },
+ {
+  "trajectory_id": "trail_gaia_bc9c8f8dc13a",
+  "split": "gaia",
+  "n_steps": 42,
+  "n_events": 4,
+  "chars_A": 78367,
+  "chars_B": 70872
+ },
+ {
+  "trajectory_id": "trail_gaia_72877db59183",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 10114,
+  "chars_B": 6897
+ },
+ {
+  "trajectory_id": "trail_gaia_bcaad76af172",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 10186,
+  "chars_B": 7089
+ },
+ {
+  "trajectory_id": "trail_gaia_f84e4dfe98f9",
+  "split": "gaia",
+  "n_steps": 65,
+  "n_events": 7,
+  "chars_A": 129175,
+  "chars_B": 119357
+ },
+ {
+  "trajectory_id": "trail_gaia_b93b2145c5e2",
+  "split": "gaia",
+  "n_steps": 33,
+  "n_events": 5,
+  "chars_A": 65199,
+  "chars_B": 59608
+ },
+ {
+  "trajectory_id": "trail_gaia_dbc070b918d4",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 8108,
+  "chars_B": 5040
+ },
+ {
+  "trajectory_id": "trail_gaia_21f0c6c8d76a",
+  "split": "gaia",
+  "n_steps": 28,
+  "n_events": 6,
+  "chars_A": 49515,
+  "chars_B": 44354
+ },
+ {
+  "trajectory_id": "trail_gaia_62df2a06b647",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 12348,
+  "chars_B": 9042
+ },
+ {
+  "trajectory_id": "trail_gaia_2209204b631e",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 11407,
+  "chars_B": 8184
+ },
+ {
+  "trajectory_id": "trail_gaia_d67a8ae853c0",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 1,
+  "chars_A": 10633,
+  "chars_B": 7404
+ },
+ {
+  "trajectory_id": "trail_gaia_e491d73ca2fd",
+  "split": "gaia",
+  "n_steps": 12,
+  "n_events": 2,
+  "chars_A": 12344,
+  "chars_B": 8905
+ },
+ {
+  "trajectory_id": "trail_gaia_915d2c668796",
+  "split": "gaia",
+  "n_steps": 152,
+  "n_events": 10,
+  "chars_A": 195373,
+  "chars_B": 177291
+ },
+ {
+  "trajectory_id": "trail_gaia_b810534e7915",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 12034,
+  "chars_B": 8754
+ },
+ {
+  "trajectory_id": "trail_gaia_396b6aa1ab86",
+  "split": "gaia",
+  "n_steps": 73,
+  "n_events": 5,
+  "chars_A": 98242,
+  "chars_B": 88980
+ },
+ {
+  "trajectory_id": "trail_gaia_876eb108c865",
+  "split": "gaia",
+  "n_steps": 12,
+  "n_events": 4,
+  "chars_A": 16467,
+  "chars_B": 12882
+ },
+ {
+  "trajectory_id": "trail_gaia_a5c2947f441d",
+  "split": "gaia",
+  "n_steps": 59,
+  "n_events": 6,
+  "chars_A": 83172,
+  "chars_B": 74853
+ },
+ {
+  "trajectory_id": "trail_gaia_63ac9e03bf75",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 14944,
+  "chars_B": 11662
+ },
+ {
+  "trajectory_id": "trail_gaia_3215fc75e81b",
+  "split": "gaia",
+  "n_steps": 17,
+  "n_events": 1,
+  "chars_A": 25982,
+  "chars_B": 22031
+ },
+ {
+  "trajectory_id": "trail_gaia_331aece579d9",
+  "split": "gaia",
+  "n_steps": 14,
+  "n_events": 2,
+  "chars_A": 31043,
+  "chars_B": 27308
+ },
+ {
+  "trajectory_id": "trail_gaia_f75d18151ad9",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 9623,
+  "chars_B": 6556
+ },
+ {
+  "trajectory_id": "trail_gaia_3f05ba33cd4a",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 9547,
+  "chars_B": 6448
+ },
+ {
+  "trajectory_id": "trail_gaia_f39aec9b8a61",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 7924,
+  "chars_B": 4860
+ },
+ {
+  "trajectory_id": "trail_gaia_0adc4f3b99d9",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 11394,
+  "chars_B": 8294
+ },
+ {
+  "trajectory_id": "trail_gaia_f2de3b74884d",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 10282,
+  "chars_B": 7199
+ },
+ {
+  "trajectory_id": "trail_gaia_01c5727165fc",
+  "split": "gaia",
+  "n_steps": 48,
+  "n_events": 8,
+  "chars_A": 74492,
+  "chars_B": 66964
+ },
+ {
+  "trajectory_id": "trail_gaia_e6ca28af6722",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 9321,
+  "chars_B": 6232
+ },
+ {
+  "trajectory_id": "trail_gaia_5bbd1534b199",
+  "split": "gaia",
+  "n_steps": 62,
+  "n_events": 10,
+  "chars_A": 79474,
+  "chars_B": 70474
+ },
+ {
+  "trajectory_id": "trail_gaia_9e67afe0ff4e",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 8648,
+  "chars_B": 5580
+ },
+ {
+  "trajectory_id": "trail_gaia_772605f0794b",
+  "split": "gaia",
+  "n_steps": 28,
+  "n_events": 6,
+  "chars_A": 50062,
+  "chars_B": 45046
+ },
+ {
+  "trajectory_id": "trail_gaia_9cd6dc7c0af6",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 11235,
+  "chars_B": 8109
+ },
+ {
+  "trajectory_id": "trail_gaia_b7f8fcd48477",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 8962,
+  "chars_B": 5845
+ },
+ {
+  "trajectory_id": "trail_gaia_7c98d39b2699",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 8515,
+  "chars_B": 5438
+ },
+ {
+  "trajectory_id": "trail_gaia_88c63c780aba",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 11757,
+  "chars_B": 8659
+ },
+ {
+  "trajectory_id": "trail_gaia_6e64c2e54332",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 2,
+  "chars_A": 14271,
+  "chars_B": 11021
+ },
+ {
+  "trajectory_id": "trail_gaia_d9a8dff7edce",
+  "split": "gaia",
+  "n_steps": 13,
+  "n_events": 5,
+  "chars_A": 13593,
+  "chars_B": 10104
+ },
+ {
+  "trajectory_id": "trail_gaia_cbefff615c15",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 1,
+  "chars_A": 11560,
+  "chars_B": 8299
+ },
+ {
+  "trajectory_id": "trail_gaia_4c79c8ba0cf1",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 9058,
+  "chars_B": 5977
+ },
+ {
+  "trajectory_id": "trail_gaia_33cedc57294f",
+  "split": "gaia",
+  "n_steps": 44,
+  "n_events": 6,
+  "chars_A": 65881,
+  "chars_B": 59266
+ },
+ {
+  "trajectory_id": "trail_gaia_fb3333ca30eb",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 9735,
+  "chars_B": 6642
+ },
+ {
+  "trajectory_id": "trail_gaia_ee939c276d2b",
+  "split": "gaia",
+  "n_steps": 88,
+  "n_events": 8,
+  "chars_A": 123451,
+  "chars_B": 113080
+ },
+ {
+  "trajectory_id": "trail_gaia_41b597524173",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 8994,
+  "chars_B": 5882
+ },
+ {
+  "trajectory_id": "trail_gaia_0035f455b3ff",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 9193,
+  "chars_B": 6119
+ },
+ {
+  "trajectory_id": "trail_gaia_aa76e85e274b",
+  "split": "gaia",
+  "n_steps": 9,
+  "n_events": 1,
+  "chars_A": 11266,
+  "chars_B": 8005
+ },
+ {
+  "trajectory_id": "trail_gaia_2713fa0aa73f",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 2,
+  "chars_A": 9560,
+  "chars_B": 6467
+ },
+ {
+  "trajectory_id": "trail_gaia_3acaa3150977",
+  "split": "gaia",
+  "n_steps": 28,
+  "n_events": 5,
+  "chars_A": 35233,
+  "chars_B": 30384
+ },
+ {
+  "trajectory_id": "trail_gaia_27a6c5ebc331",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 7995,
+  "chars_B": 4869
+ },
+ {
+  "trajectory_id": "trail_gaia_f04b425c107f",
+  "split": "gaia",
+  "n_steps": 23,
+  "n_events": 6,
+  "chars_A": 27077,
+  "chars_B": 22730
+ },
+ {
+  "trajectory_id": "trail_gaia_911e853f02d0",
+  "split": "gaia",
+  "n_steps": 7,
+  "n_events": 1,
+  "chars_A": 8792,
+  "chars_B": 5726
+ },
+ {
+  "trajectory_id": "trail_swe_58bfe9dde723",
+  "split": "swe",
+  "n_steps": 22,
+  "n_events": 3,
+  "chars_A": 39453,
+  "chars_B": 34225
+ },
+ {
+  "trajectory_id": "trail_swe_81d7ec041d71",
+  "split": "swe",
+  "n_steps": 17,
+  "n_events": 3,
+  "chars_A": 30840,
+  "chars_B": 26316
+ },
+ {
+  "trajectory_id": "trail_swe_0f7f322da4c9",
+  "split": "swe",
+  "n_steps": 50,
+  "n_events": 6,
+  "chars_A": 54990,
+  "chars_B": 47652
+ },
+ {
+  "trajectory_id": "trail_swe_567b83e63b59",
+  "split": "swe",
+  "n_steps": 13,
+  "n_events": 4,
+  "chars_A": 33000,
+  "chars_B": 28687
+ },
+ {
+  "trajectory_id": "trail_swe_cc73c286ecf3",
+  "split": "swe",
+  "n_steps": 22,
+  "n_events": 6,
+  "chars_A": 38516,
+  "chars_B": 33573
+ },
+ {
+  "trajectory_id": "trail_swe_68b2aa2892a6",
+  "split": "swe",
+  "n_steps": 52,
+  "n_events": 9,
+  "chars_A": 86650,
+  "chars_B": 77961
+ },
+ {
+  "trajectory_id": "trail_swe_fdaf88f3c043",
+  "split": "swe",
+  "n_steps": 28,
+  "n_events": 2,
+  "chars_A": 45132,
+  "chars_B": 39529
+ },
+ {
+  "trajectory_id": "trail_swe_8fa1892f94c9",
+  "split": "swe",
+  "n_steps": 20,
+  "n_events": 7,
+  "chars_A": 32793,
+  "chars_B": 28050
+ },
+ {
+  "trajectory_id": "trail_swe_9b97e5909765",
+  "split": "swe",
+  "n_steps": 48,
+  "n_events": 8,
+  "chars_A": 82485,
+  "chars_B": 73933
+ },
+ {
+  "trajectory_id": "trail_swe_d63514eb0007",
+  "split": "swe",
+  "n_steps": 52,
+  "n_events": 7,
+  "chars_A": 89418,
+  "chars_B": 80704
+ },
+ {
+  "trajectory_id": "trail_swe_da17836ad8ec",
+  "split": "swe",
+  "n_steps": 15,
+  "n_events": 6,
+  "chars_A": 33608,
+  "chars_B": 29010
+ },
+ {
+  "trajectory_id": "trail_swe_72822db6e120",
+  "split": "swe",
+  "n_steps": 13,
+  "n_events": 1,
+  "chars_A": 16986,
+  "chars_B": 13076
+ },
+ {
+  "trajectory_id": "trail_swe_272cdc645b73",
+  "split": "swe",
+  "n_steps": 56,
+  "n_events": 9,
+  "chars_A": 85412,
+  "chars_B": 76350
+ },
+ {
+  "trajectory_id": "trail_swe_f12834d0194e",
+  "split": "swe",
+  "n_steps": 17,
+  "n_events": 6,
+  "chars_A": 36072,
+  "chars_B": 31216
+ },
+ {
+  "trajectory_id": "trail_swe_b4f13f317583",
+  "split": "swe",
+  "n_steps": 32,
+  "n_events": 12,
+  "chars_A": 35850,
+  "chars_B": 30108
+ },
+ {
+  "trajectory_id": "trail_swe_83bce802f0f1",
+  "split": "swe",
+  "n_steps": 37,
+  "n_events": 8,
+  "chars_A": 57708,
+  "chars_B": 51093
+ },
+ {
+  "trajectory_id": "trail_swe_e88b6bbc9439",
+  "split": "swe",
+  "n_steps": 42,
+  "n_events": 10,
+  "chars_A": 71921,
+  "chars_B": 64588
+ },
+ {
+  "trajectory_id": "trail_swe_7ddf86eec042",
+  "split": "swe",
+  "n_steps": 40,
+  "n_events": 8,
+  "chars_A": 69132,
+  "chars_B": 61529
+ },
+ {
+  "trajectory_id": "trail_swe_c104d0e28f4f",
+  "split": "swe",
+  "n_steps": 32,
+  "n_events": 3,
+  "chars_A": 53215,
+  "chars_B": 46897
+ },
+ {
+  "trajectory_id": "trail_swe_e7bdf7bbf6b9",
+  "split": "swe",
+  "n_steps": 26,
+  "n_events": 8,
+  "chars_A": 37088,
+  "chars_B": 31982
+ },
+ {
+  "trajectory_id": "trail_swe_0e6f7928953a",
+  "split": "swe",
+  "n_steps": 30,
+  "n_events": 6,
+  "chars_A": 50747,
+  "chars_B": 44623
+ },
+ {
+  "trajectory_id": "trail_swe_fa4a1e7a2eb8",
+  "split": "swe",
+  "n_steps": 34,
+  "n_events": 9,
+  "chars_A": 50695,
+  "chars_B": 44425
+ },
+ {
+  "trajectory_id": "trail_swe_7930cbe4edc3",
+  "split": "swe",
+  "n_steps": 22,
+  "n_events": 5,
+  "chars_A": 33268,
+  "chars_B": 28413
+ },
+ {
+  "trajectory_id": "trail_swe_3e65ac7e09b0",
+  "split": "swe",
+  "n_steps": 48,
+  "n_events": 6,
+  "chars_A": 70234,
+  "chars_B": 61842
+ },
+ {
+  "trajectory_id": "trail_swe_b1faa4956c1e",
+  "split": "swe",
+  "n_steps": 28,
+  "n_events": 6,
+  "chars_A": 62029,
+  "chars_B": 55647
+ },
+ {
+  "trajectory_id": "trail_swe_790482a54f98",
+  "split": "swe",
+  "n_steps": 30,
+  "n_events": 6,
+  "chars_A": 49201,
+  "chars_B": 42970
+ },
+ {
+  "trajectory_id": "trail_swe_58220f414fdb",
+  "split": "swe",
+  "n_steps": 30,
+  "n_events": 6,
+  "chars_A": 44281,
+  "chars_B": 38574
+ },
+ {
+  "trajectory_id": "trail_swe_2102eea2af63",
+  "split": "swe",
+  "n_steps": 20,
+  "n_events": 6,
+  "chars_A": 35299,
+  "chars_B": 30575
+ },
+ {
+  "trajectory_id": "trail_swe_8ddae19d9258",
+  "split": "swe",
+  "n_steps": 50,
+  "n_events": 5,
+  "chars_A": 95633,
+  "chars_B": 86908
+ },
+ {
+  "trajectory_id": "trail_swe_af1931b778d7",
+  "split": "swe",
+  "n_steps": 40,
+  "n_events": 9,
+  "chars_A": 59648,
+  "chars_B": 52570
+ }
+]

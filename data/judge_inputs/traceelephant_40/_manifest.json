@@ -1,0 +1,242 @@
+[
+ {
+  "trajectory_id": "assistantbench_task_9_gpt-4o_txdtswz9bhdt",
+  "n_steps": 12,
+  "chars_A": 36558,
+  "chars_B": 32749
+ },
+ {
+  "trajectory_id": "assistantbench_task_25_gpt-4o_az0e10z69rat",
+  "n_steps": 10,
+  "chars_A": 34288,
+  "chars_B": 30565
+ },
+ {
+  "trajectory_id": "assistantbench_task_31_gpt-4o_dy9f8k11j71z",
+  "n_steps": 24,
+  "chars_A": 56415,
+  "chars_B": 51646
+ },
+ {
+  "trajectory_id": "assistantbench_task_19_gpt-4o_zp2upt115czq",
+  "n_steps": 12,
+  "chars_A": 35172,
+  "chars_B": 31346
+ },
+ {
+  "trajectory_id": "assistantbench_task_28_gpt-4o_zbdtn0ovf4x2",
+  "n_steps": 12,
+  "chars_A": 33383,
+  "chars_B": 29537
+ },
+ {
+  "trajectory_id": "assistantbench_task_29_gpt-4o_9v90s38k6fsl",
+  "n_steps": 10,
+  "chars_A": 28866,
+  "chars_B": 25246
+ },
+ {
+  "trajectory_id": "assistantbench_task_10_gpt-4o_cetjz34h6k53",
+  "n_steps": 8,
+  "chars_A": 28384,
+  "chars_B": 24875
+ },
+ {
+  "trajectory_id": "assistantbench_task_0_gpt-4o_8jqg5bbthx21",
+  "n_steps": 9,
+  "chars_A": 30473,
+  "chars_B": 26872
+ },
+ {
+  "trajectory_id": "gaia_task_71_gpt-4o_9g7y97h0nult",
+  "n_steps": 59,
+  "chars_A": 56053,
+  "chars_B": 49345
+ },
+ {
+  "trajectory_id": "gaia_task_65_gpt-4o_22ugnd715gpd",
+  "n_steps": 22,
+  "chars_A": 38491,
+  "chars_B": 34033
+ },
+ {
+  "trajectory_id": "gaia_task_43_gpt-4o_5v14b2ozy8ql",
+  "n_steps": 9,
+  "chars_A": 28590,
+  "chars_B": 25063
+ },
+ {
+  "trajectory_id": "gaia_task_59_gpt-4o_ll47f20jbsfw",
+  "n_steps": 15,
+  "chars_A": 36887,
+  "chars_B": 32852
+ },
+ {
+  "trajectory_id": "gaia_task_145_gpt-4o_e9hnucwh1ucc",
+  "n_steps": 5,
+  "chars_A": 20696,
+  "chars_B": 17466
+ },
+ {
+  "trajectory_id": "gaia_task_121_gpt-4o_mo0aaxgm1lz3",
+  "n_steps": 7,
+  "chars_A": 24907,
+  "chars_B": 21569
+ },
+ {
+  "trajectory_id": "gaia_task_156_gpt-4o_9s0s7753pgbd",
+  "n_steps": 15,
+  "chars_A": 33015,
+  "chars_B": 29074
+ },
+ {
+  "trajectory_id": "gaia_task_111_gpt-4o_j11nwklarvzs",
+  "n_steps": 19,
+  "chars_A": 31682,
+  "chars_B": 27467
+ },
+ {
+  "trajectory_id": "assistant_bench_task_2_gpt_4o_iepkkrix9ql4",
+  "n_steps": 47,
+  "chars_A": 132984,
+  "chars_B": 124081
+ },
+ {
+  "trajectory_id": "assistant_bench_task_18_gpt_4o_1qg6k1eit88j",
+  "n_steps": 22,
+  "chars_A": 63448,
+  "chars_B": 57831
+ },
+ {
+  "trajectory_id": "assistant_bench_task_9_gpt_4o_mu677jiqf6ex",
+  "n_steps": 29,
+  "chars_A": 80118,
+  "chars_B": 73713
+ },
+ {
+  "trajectory_id": "assistant_bench_task_29_gpt_4o_zukrf40ab3t4",
+  "n_steps": 18,
+  "chars_A": 50272,
+  "chars_B": 45276
+ },
+ {
+  "trajectory_id": "assistant_bench_task_11_gpt_4o_gkbhpjbsrrde",
+  "n_steps": 20,
+  "chars_A": 54935,
+  "chars_B": 49668
+ },
+ {
+  "trajectory_id": "assistant_bench_task_27_gpt_4o_dgtbz0ezx8gc",
+  "n_steps": 41,
+  "chars_A": 129730,
+  "chars_B": 121178
+ },
+ {
+  "trajectory_id": "assistant_bench_task_20_gpt_4o_y875w3n64g5u",
+  "n_steps": 23,
+  "chars_A": 72942,
+  "chars_B": 66881
+ },
+ {
+  "trajectory_id": "assistant_bench_task_22_gpt_4o_uujrpae2vge6",
+  "n_steps": 46,
+  "chars_A": 154761,
+  "chars_B": 145618
+ },
+ {
+  "trajectory_id": "gaia_task_147_gpt_4o_tzbt42416nho",
+  "n_steps": 14,
+  "chars_A": 41256,
+  "chars_B": 36710
+ },
+ {
+  "trajectory_id": "gaia_task_43_gpt_4o_vf12v672b645",
+  "n_steps": 37,
+  "chars_A": 129510,
+  "chars_B": 121223
+ },
+ {
+  "trajectory_id": "gaia_task_55_gpt_4o_pr5s6osqy6v7",
+  "n_steps": 36,
+  "chars_A": 143204,
+  "chars_B": 134739
+ },
+ {
+  "trajectory_id": "gaia_task_139_gpt_4o_gmcyegtn3d08",
+  "n_steps": 44,
+  "chars_A": 138424,
+  "chars_B": 129345
+ },
+ {
+  "trajectory_id": "gaia_task_67_gpt_4o_6l7z68qpnu9k",
+  "n_steps": 47,
+  "chars_A": 129431,
+  "chars_B": 120456
+ },
+ {
+  "trajectory_id": "gaia_task_69_gpt_4o_7ofkbo772p9w",
+  "n_steps": 45,
+  "chars_A": 146608,
+  "chars_B": 137545
+ },
+ {
+  "trajectory_id": "gaia_task_126_gpt_4o_ro4e1lp48rwz",
+  "n_steps": 37,
+  "chars_A": 130560,
+  "chars_B": 121744
+ },
+ {
+  "trajectory_id": "gaia_task_117_gpt_4o_4g54pcu5gyyj",
+  "n_steps": 50,
+  "chars_A": 149146,
+  "chars_B": 139935
+ },
+ {
+  "trajectory_id": "matplotlib__matplotlib-20826",
+  "n_steps": 21,
+  "chars_A": 40121,
+  "chars_B": 34939
+ },
+ {
+  "trajectory_id": "sphinx-doc__sphinx-10466",
+  "n_steps": 22,
+  "chars_A": 40384,
+  "chars_B": 34749
+ },
+ {
+  "trajectory_id": "sphinx-doc__sphinx-10323",
+  "n_steps": 50,
+  "chars_A": 130092,
+  "chars_B": 121254
+ },
+ {
+  "trajectory_id": "django__django-11490",
+  "n_steps": 38,
+  "chars_A": 53305,
+  "chars_B": 46609
+ },
+ {
+  "trajectory_id": "pydata__xarray-2905",
+  "n_steps": 18,
+  "chars_A": 33041,
+  "chars_B": 28223
+ },
+ {
+  "trajectory_id": "sympy__sympy-13551",
+  "n_steps": 41,
+  "chars_A": 57016,
+  "chars_B": 50095
+ },
+ {
+  "trajectory_id": "matplotlib__matplotlib-20676",
+  "n_steps": 28,
+  "chars_A": 67400,
+  "chars_B": 60395
+ },
+ {
+  "trajectory_id": "sympy__sympy-13091",
+  "n_steps": 25,
+  "chars_A": 33777,
+  "chars_B": 28595
+ }
+]

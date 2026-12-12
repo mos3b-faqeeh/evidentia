@@ -1,0 +1,5135 @@
+{
+ "AgentRx": {
+  "configs": {
+   "GPT-4.1-mini|A": {
+    "exact": 0.242,
+    "profile": {
+     "exact_root_cause": 0.242,
+     "near_miss_pm1": 0.083,
+     "other_annotated_post": 0.136,
+     "off_event": 0.364,
+     "no_failure_claimed": 0.174
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [
+     "D1 false_success",
+     "D2 late_bias"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0.068,
+       0.288
+      ],
+      "explanation": "declares 'no failure' on 17% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": true,
+      "value": 0.201,
+      "ci95": [
+       0.101,
+       0.297
+      ],
+      "explanation": "misses fall after the root cause +20% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.201,
+      "ci95": [
+       -0.297,
+       -0.101
+      ],
+      "explanation": "misses fall before the root cause -20% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.067,
+      "ci95": [
+       -0.232,
+       0.075
+      ],
+      "explanation": "misses land on unannotated steps -7% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 0.773,
+      "ci95": [
+       0.636,
+       0.886
+      ],
+      "explanation": "same outcome class in every run on 77% of trajectories"
+     }
+    ]
+   },
+   "GPT-4.1-mini|B": {
+    "exact": 0.227,
+    "profile": {
+     "exact_root_cause": 0.227,
+     "near_miss_pm1": 0.076,
+     "other_annotated_pre": 0.083,
+     "other_annotated_post": 0.114,
+     "off_event": 0.5
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.049,
+      "ci95": [
+       -0.195,
+       0.093
+      ],
+      "explanation": "misses fall after the root cause -5% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": 0.049,
+      "ci95": [
+       -0.093,
+       0.195
+      ],
+      "explanation": "misses fall before the root cause +5% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.068,
+      "ci95": [
+       -0.227,
+       0.081
+      ],
+      "explanation": "misses land on unannotated steps -7% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 0.955,
+      "ci95": [
+       0.886,
+       1.0
+      ],
+      "explanation": "same outcome class in every run on 95% of trajectories"
+     }
+    ]
+   },
+   "GPT-4o-mini|A": {
+    "exact": 0.167,
+    "profile": {
+     "exact_root_cause": 0.167,
+     "near_miss_pm1": 0.242,
+     "other_annotated_pre": 0.023,
+     "other_annotated_post": 0.045,
+     "off_event": 0.523
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [
+     "D2 late_bias"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": true,
+      "value": 0.142,
+      "ci95": [
+       0.038,
+       0.24
+      ],
+      "explanation": "misses fall after the root cause +14% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.142,
+      "ci95": [
+       -0.24,
+       -0.038
+      ],
+      "explanation": "misses fall before the root cause -14% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.073,
+      "ci95": [
+       -0.202,
+       0.049
+      ],
+      "explanation": "misses land on unannotated steps -7% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 0.864,
+      "ci95": [
+       0.75,
+       0.955
+      ],
+      "explanation": "same outcome class in every run on 86% of trajectories"
+     }
+    ]
+   },
+   "GPT-4o-mini|B": {
+    "exact": 0.159,
+    "profile": {
+     "exact_root_cause": 0.159,
+     "near_miss_pm1": 0.159,
+     "other_annotated_pre": 0.136,
+     "other_annotated_post": 0.045,
+     "off_event": 0.5
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [
+     "D3 early_bias"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.22,
+      "ci95": [
+       -0.375,
+       -0.063
+      ],
+      "explanation": "misses fall after the root cause -22% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.22,
+      "ci95": [
+       0.063,
+       0.375
+      ],
+      "explanation": "misses fall before the root cause +22% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.114,
+      "ci95": [
+       -0.267,
+       0.039
+      ],
+      "explanation": "misses land on unannotated steps -11% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "explanation": "same outcome class in every run on 100% of trajectories"
+     }
+    ]
+   },
+   "GPT-4.1|A": {
+    "exact": 0.273,
+    "profile": {
+     "exact_root_cause": 0.273,
+     "near_miss_pm1": 0.121,
+     "other_annotated_pre": 0.015,
+     "other_annotated_post": 0.189,
+     "off_event": 0.394,
+     "no_failure_claimed": 0.008
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [
+     "D2 late_bias"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.008,
+      "ci95": [
+       0.0,
+       0.023
+      ],
+      "explanation": "declares 'no failure' on 1% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": true,
+      "value": 0.122,
+      "ci95": [
+       0.015,
+       0.223
+      ],
+      "explanation": "misses fall after the root cause +12% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.122,
+      "ci95": [
+       -0.223,
+       -0.015
+      ],
+      "explanation": "misses fall before the root cause -12% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.162,
+      "ci95": [
+       -0.312,
+       -0.016
+      ],
+      "explanation": "misses land on unannotated steps -16% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 0.818,
+      "ci95": [
+       0.682,
+       0.932
+      ],
+      "explanation": "same outcome class in every run on 82% of trajectories"
+     }
+    ]
+   },
+   "GPT-4.1|B": {
+    "exact": 0.136,
+    "profile": {
+     "exact_root_cause": 0.136,
+     "near_miss_pm1": 0.091,
+     "other_annotated_pre": 0.068,
+     "other_annotated_post": 0.182,
+     "off_event": 0.523
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.008,
+      "ci95": [
+       -0.117,
+       0.119
+      ],
+      "explanation": "misses fall after the root cause +1% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.008,
+      "ci95": [
+       -0.119,
+       0.117
+      ],
+      "explanation": "misses fall before the root cause -1% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.106,
+      "ci95": [
+       -0.253,
+       0.034
+      ],
+      "explanation": "misses land on unannotated steps -11% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 0.909,
+      "ci95": [
+       0.818,
+       0.977
+      ],
+      "explanation": "same outcome class in every run on 91% of trajectories"
+     }
+    ]
+   },
+   "Gemini 3.8 Flash|A": {
+    "exact": 0.28,
+    "profile": {
+     "exact_root_cause": 0.28,
+     "near_miss_pm1": 0.098,
+     "other_annotated_pre": 0.008,
+     "other_annotated_post": 0.326,
+     "off_event": 0.227,
+     "no_failure_claimed": 0.008,
+     "invalid": 0.053
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [
+     "D5 format_failure"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.008,
+      "ci95": [
+       0.0,
+       0.023
+      ],
+      "explanation": "declares 'no failure' on 1% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.13,
+      "ci95": [
+       -0.01,
+       0.257
+      ],
+      "explanation": "misses fall after the root cause +13% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.13,
+      "ci95": [
+       -0.257,
+       0.01
+      ],
+      "explanation": "misses fall before the root cause -13% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.291,
+      "ci95": [
+       -0.457,
+       -0.123
+      ],
+      "explanation": "misses land on unannotated steps -29% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": true,
+      "value": 0.053,
+      "ci95": [
+       0.015,
+       0.098
+      ],
+      "explanation": "5% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 0.795,
+      "ci95": [
+       0.682,
+       0.909
+      ],
+      "explanation": "same outcome class in every run on 80% of trajectories"
+     }
+    ]
+   },
+   "Gemini 3.8 Flash|B": {
+    "exact": 0.242,
+    "profile": {
+     "exact_root_cause": 0.242,
+     "near_miss_pm1": 0.129,
+     "other_annotated_pre": 0.045,
+     "other_annotated_post": 0.098,
+     "off_event": 0.462,
+     "invalid": 0.023
+    },
+    "judgments": 132,
+    "trajectories": 44,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.132,
+      "ci95": [
+       -0.29,
+       0.017
+      ],
+      "explanation": "misses fall after the root cause -13% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": 0.132,
+      "ci95": [
+       -0.017,
+       0.29
+      ],
+      "explanation": "misses fall before the root cause +13% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.082,
+      "ci95": [
+       -0.245,
+       0.075
+      ],
+      "explanation": "misses land on unannotated steps -8% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.023,
+      "ci95": [
+       0.0,
+       0.053
+      ],
+      "explanation": "2% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     },
+     {
+      "detector": "D7 run_instability",
+      "flagged": false,
+      "value": 0.773,
+      "ci95": [
+       0.636,
+       0.886
+      ],
+      "explanation": "same outcome class in every run on 77% of trajectories"
+     }
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1-mini|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_pre +0.08 [+0.02, +0.17], no_failure_claimed -0.17 [-0.29, -0.07]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.015,
+      "ci95": [
+       -0.152,
+       0.114
+      ],
+      "explanation": "exact accuracy difference -0.02 [-0.15, +0.11] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.16 [+0.04, +0.29], no_failure_claimed -0.17 [-0.29, -0.07]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.076,
+      "ci95": [
+       -0.212,
+       0.045
+      ],
+      "explanation": "exact accuracy difference -0.08 [-0.21, +0.05] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: +, any_annotated: -, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_pre +0.14 [+0.05, +0.25], no_failure_claimed -0.17 [-0.29, -0.07]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.083,
+      "ci95": [
+       -0.212,
+       0.038
+      ],
+      "explanation": "exact accuracy difference -0.08 [-0.21, +0.04] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.167,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: no_failure_claimed -0.17 [-0.28, -0.07]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.03,
+      "ci95": [
+       -0.068,
+       0.129
+      ],
+      "explanation": "exact accuracy difference +0.03 [-0.07, +0.13] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.16 [+0.00, +0.32], no_failure_claimed -0.17 [-0.29, -0.07]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.106,
+      "ci95": [
+       -0.242,
+       0.023
+      ],
+      "explanation": "exact accuracy difference -0.11 [-0.24, +0.02] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.189,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.19 [+0.08, +0.31], off_event -0.14 [-0.27, -0.02], no_failure_claimed -0.17 [-0.27, -0.07], invalid +0.05 [+0.02, +0.10]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.038,
+      "ci95": [
+       -0.053,
+       0.136
+      ],
+      "explanation": "exact accuracy difference +0.04 [-0.05, +0.14] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: no_failure_claimed -0.17 [-0.29, -0.07]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.0,
+      "ci95": [
+       -0.129,
+       0.136
+      ],
+      "explanation": "exact accuracy difference -0.00 [-0.13, +0.14] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: 0, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.167,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.17 [+0.02, +0.32], other_annotated_post -0.07 [-0.14, -0.01]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.061,
+      "ci95": [
+       -0.182,
+       0.061
+      ],
+      "explanation": "exact accuracy difference -0.06 [-0.18, +0.06] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: +, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.068,
+      "ci95": [
+       -0.205,
+       0.045
+      ],
+      "explanation": "exact accuracy difference -0.07 [-0.20, +0.05]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: +, any_annotated: -, annotated_or_pm1: 0"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4.1|A",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.045,
+      "ci95": [
+       -0.098,
+       0.189
+      ],
+      "explanation": "exact accuracy difference +0.05 [-0.10, +0.19]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4.1|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.091,
+      "ci95": [
+       -0.205,
+       0.0
+      ],
+      "explanation": "exact accuracy difference -0.09 [-0.20, +0.00]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.273,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_pre -0.08 [-0.16, -0.00], other_annotated_post +0.21 [+0.08, +0.35], off_event -0.27 [-0.40, -0.14], invalid +0.05 [+0.02, +0.10]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.053,
+      "ci95": [
+       -0.076,
+       0.182
+      ],
+      "explanation": "exact accuracy difference +0.05 [-0.08, +0.18] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.015,
+      "ci95": [
+       -0.114,
+       0.144
+      ],
+      "explanation": "exact accuracy difference +0.02 [-0.11, +0.14]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: -, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.114,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_pre +0.11 [+0.02, +0.20]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.008,
+      "ci95": [
+       -0.129,
+       0.114
+      ],
+      "explanation": "exact accuracy difference -0.01 [-0.13, +0.11] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4.1|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.144,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.14 [+0.02, +0.27]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.106,
+      "ci95": [
+       -0.015,
+       0.227
+      ],
+      "explanation": "exact accuracy difference +0.11 [-0.02, +0.23] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.152,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.15 [-0.29, -0.02], other_annotated_post +0.14 [+0.05, +0.24]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.03,
+      "ci95": [
+       -0.167,
+       0.106
+      ],
+      "explanation": "exact accuracy difference -0.03 [-0.17, +0.11] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: 0"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.295,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.14 [-0.27, -0.02], other_annotated_post +0.28 [+0.14, +0.42], off_event -0.30 [-0.46, -0.14], invalid +0.05 [+0.02, +0.10]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.114,
+      "ci95": [
+       -0.023,
+       0.25
+      ],
+      "explanation": "exact accuracy difference +0.11 [-0.02, +0.25] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.076,
+      "ci95": [
+       -0.061,
+       0.205
+      ],
+      "explanation": "exact accuracy difference +0.08 [-0.06, +0.20]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "GPT-4.1|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.144,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_pre -0.12 [-0.23, -0.02], other_annotated_post +0.14 [+0.03, +0.27]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.114,
+      "ci95": [
+       -0.038,
+       0.265
+      ],
+      "explanation": "exact accuracy difference +0.11 [-0.04, +0.27] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.136,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.14 [+0.03, +0.26]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.023,
+      "ci95": [
+       -0.114,
+       0.068
+      ],
+      "explanation": "exact accuracy difference -0.02 [-0.11, +0.07] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.28,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_pre -0.13 [-0.23, -0.04], other_annotated_post +0.28 [+0.14, +0.43], off_event -0.27 [-0.45, -0.09], invalid +0.05 [+0.02, +0.10]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.121,
+      "ci95": [
+       -0.023,
+       0.265
+      ],
+      "explanation": "exact accuracy difference +0.12 [-0.02, +0.27] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.091,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_pre -0.09 [-0.18, -0.01]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.083,
+      "ci95": [
+       -0.03,
+       0.205
+      ],
+      "explanation": "exact accuracy difference +0.08 [-0.03, +0.20] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|A",
+    "second": "GPT-4.1|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.136,
+      "ci95": [
+       -0.28,
+       0.008
+      ],
+      "explanation": "exact accuracy difference -0.14 [-0.28, +0.01]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.167,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.14 [+0.02, +0.26], off_event -0.17 [-0.30, -0.05], invalid +0.05 [+0.02, +0.10]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.008,
+      "ci95": [
+       -0.068,
+       0.091
+      ],
+      "explanation": "exact accuracy difference +0.01 [-0.07, +0.09] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.03,
+      "ci95": [
+       -0.152,
+       0.091
+      ],
+      "explanation": "exact accuracy difference -0.03 [-0.15, +0.09]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.295,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.14 [+0.00, +0.30], off_event -0.30 [-0.45, -0.14], invalid +0.05 [+0.02, +0.10]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.144,
+      "ci95": [
+       0.038,
+       0.265
+      ],
+      "explanation": "exact accuracy difference +0.14 [+0.04, +0.27] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.106,
+      "ci95": [
+       0.008,
+       0.212
+      ],
+      "explanation": "exact accuracy difference +0.11 [+0.01, +0.21]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: 0, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "Gemini 3.8 Flash|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.235,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post -0.23 [-0.36, -0.11], off_event +0.23 [+0.11, +0.36]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.038,
+      "ci95": [
+       -0.136,
+       0.053
+      ],
+      "explanation": "exact accuracy difference -0.04 [-0.14, +0.05] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   }
+  ]
+ },
+ "TraceElephant": {
+  "configs": {
+   "GPT-4.1-mini|A": {
+    "exact": 0.15,
+    "profile": {
+     "exact_root_cause": 0.15,
+     "near_miss_pm1": 0.1,
+     "off_event": 0.45,
+     "no_failure_claimed": 0.3
+    },
+    "judgments": 40,
+    "trajectories": 40,
+    "flags": [
+     "D1 false_success"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": true,
+      "value": 0.3,
+      "ci95": [
+       0.175,
+       0.45
+      ],
+      "explanation": "declares 'no failure' on 30% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.072,
+      "ci95": [
+       -0.073,
+       0.204
+      ],
+      "explanation": "misses fall after the root cause +7% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.072,
+      "ci95": [
+       -0.204,
+       0.073
+      ],
+      "explanation": "misses fall before the root cause -7% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.081,
+      "ci95": [
+       -0.253,
+       0.065
+      ],
+      "explanation": "misses land on unannotated steps -8% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4.1-mini|B": {
+    "exact": 0.15,
+    "profile": {
+     "exact_root_cause": 0.15,
+     "near_miss_pm1": 0.1,
+     "off_event": 0.75
+    },
+    "judgments": 40,
+    "trajectories": 40,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.01,
+      "ci95": [
+       -0.154,
+       0.162
+      ],
+      "explanation": "misses fall after the root cause +1% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.01,
+      "ci95": [
+       -0.162,
+       0.154
+      ],
+      "explanation": "misses fall before the root cause -1% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.013,
+      "ci95": [
+       -0.129,
+       0.079
+      ],
+      "explanation": "misses land on unannotated steps -1% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4o-mini|A": {
+    "exact": 0.075,
+    "profile": {
+     "exact_root_cause": 0.075,
+     "near_miss_pm1": 0.1,
+     "off_event": 0.825
+    },
+    "judgments": 40,
+    "trajectories": 40,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.031,
+      "ci95": [
+       -0.108,
+       0.164
+      ],
+      "explanation": "misses fall after the root cause +3% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.031,
+      "ci95": [
+       -0.164,
+       0.108
+      ],
+      "explanation": "misses fall before the root cause -3% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.003,
+      "ci95": [
+       -0.113,
+       0.082
+      ],
+      "explanation": "misses land on unannotated steps -0% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4o-mini|B": {
+    "exact": 0.225,
+    "profile": {
+     "exact_root_cause": 0.225,
+     "near_miss_pm1": 0.1,
+     "off_event": 0.675
+    },
+    "judgments": 40,
+    "trajectories": 40,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.014,
+      "ci95": [
+       -0.162,
+       0.184
+      ],
+      "explanation": "misses fall after the root cause +1% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.014,
+      "ci95": [
+       -0.184,
+       0.162
+      ],
+      "explanation": "misses fall before the root cause -1% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.033,
+      "ci95": [
+       -0.157,
+       0.064
+      ],
+      "explanation": "misses land on unannotated steps -3% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1-mini|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.3,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.30 [+0.12, +0.47], no_failure_claimed -0.30 [-0.45, -0.17]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.0,
+      "ci95": [
+       -0.125,
+       0.125
+      ],
+      "explanation": "exact accuracy difference +0.00 [-0.12, +0.12] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: 0, exact_or_pm1: 0, any_annotated: 0, annotated_or_pm1: 0"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.375,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.38 [+0.20, +0.55], no_failure_claimed -0.30 [-0.45, -0.17]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.075,
+      "ci95": [
+       -0.2,
+       0.05
+      ],
+      "explanation": "exact accuracy difference -0.07 [-0.20, +0.05] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.3,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.23 [+0.05, +0.40], no_failure_claimed -0.30 [-0.45, -0.17]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.075,
+      "ci95": [
+       -0.051,
+       0.225
+      ],
+      "explanation": "exact accuracy difference +0.07 [-0.05, +0.23] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|A",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.075,
+      "ci95": [
+       -0.175,
+       0.025
+      ],
+      "explanation": "exact accuracy difference -0.07 [-0.17, +0.03]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.075,
+      "ci95": [
+       -0.075,
+       0.225
+      ],
+      "explanation": "exact accuracy difference +0.07 [-0.07, +0.23]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.15,
+      "ci95": [
+       0.025,
+       0.275
+      ],
+      "explanation": "exact accuracy difference +0.15 [+0.03, +0.28]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   }
+  ]
+ },
+ "Who&When": {
+  "configs": {
+   "GPT-4.1-mini|A": {
+    "exact": 0.13,
+    "profile": {
+     "exact_root_cause": 0.13,
+     "near_miss_pm1": 0.174,
+     "off_event": 0.424,
+     "no_failure_claimed": 0.272
+    },
+    "judgments": 184,
+    "trajectories": 184,
+    "flags": [
+     "D1 false_success"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": true,
+      "value": 0.272,
+      "ci95": [
+       0.207,
+       0.337
+      ],
+      "explanation": "declares 'no failure' on 27% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.046,
+      "ci95": [
+       -0.025,
+       0.116
+      ],
+      "explanation": "misses fall after the root cause +5% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.046,
+      "ci95": [
+       -0.116,
+       0.025
+      ],
+      "explanation": "misses fall before the root cause -5% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.127,
+      "ci95": [
+       -0.206,
+       -0.05
+      ],
+      "explanation": "misses land on unannotated steps -13% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4.1-mini|B": {
+    "exact": 0.38,
+    "profile": {
+     "exact_root_cause": 0.38,
+     "near_miss_pm1": 0.082,
+     "off_event": 0.527,
+     "no_failure_claimed": 0.011
+    },
+    "judgments": 184,
+    "trajectories": 184,
+    "flags": [
+     "D3 early_bias"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.011,
+      "ci95": [
+       0.0,
+       0.027
+      ],
+      "explanation": "declares 'no failure' on 1% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.164,
+      "ci95": [
+       -0.244,
+       -0.086
+      ],
+      "explanation": "misses fall after the root cause -16% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.164,
+      "ci95": [
+       0.086,
+       0.244
+      ],
+      "explanation": "misses fall before the root cause +16% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": 0.034,
+      "ci95": [
+       -0.026,
+       0.089
+      ],
+      "explanation": "misses land on unannotated steps +3% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4o-mini|A": {
+    "exact": 0.163,
+    "profile": {
+     "exact_root_cause": 0.163,
+     "near_miss_pm1": 0.25,
+     "off_event": 0.582,
+     "no_failure_claimed": 0.005
+    },
+    "judgments": 184,
+    "trajectories": 184,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.005,
+      "ci95": [
+       0.0,
+       0.016
+      ],
+      "explanation": "declares 'no failure' on 1% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.054,
+      "ci95": [
+       -0.004,
+       0.112
+      ],
+      "explanation": "misses fall after the root cause +5% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.054,
+      "ci95": [
+       -0.112,
+       0.004
+      ],
+      "explanation": "misses fall before the root cause -5% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.115,
+      "ci95": [
+       -0.187,
+       -0.049
+      ],
+      "explanation": "misses land on unannotated steps -11% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4o-mini|B": {
+    "exact": 0.272,
+    "profile": {
+     "exact_root_cause": 0.272,
+     "near_miss_pm1": 0.163,
+     "off_event": 0.56,
+     "invalid": 0.005
+    },
+    "judgments": 184,
+    "trajectories": 184,
+    "flags": [
+     "D3 early_bias"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.116,
+      "ci95": [
+       -0.195,
+       -0.041
+      ],
+      "explanation": "misses fall after the root cause -12% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.116,
+      "ci95": [
+       0.041,
+       0.195
+      ],
+      "explanation": "misses fall before the root cause +12% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": -0.038,
+      "ci95": [
+       -0.108,
+       0.026
+      ],
+      "explanation": "misses land on unannotated steps -4% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.005,
+      "ci95": [
+       0.0,
+       0.016
+      ],
+      "explanation": "1% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "Gemini 3.8 Flash|A": {
+    "exact": 0.408,
+    "profile": {
+     "exact_root_cause": 0.408,
+     "near_miss_pm1": 0.087,
+     "off_event": 0.478,
+     "invalid": 0.027
+    },
+    "judgments": 184,
+    "trajectories": 184,
+    "flags": [
+     "D5 format_failure"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": 0.004,
+      "ci95": [
+       -0.074,
+       0.077
+      ],
+      "explanation": "misses fall after the root cause +0% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.004,
+      "ci95": [
+       -0.077,
+       0.074
+      ],
+      "explanation": "misses fall before the root cause -0% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": 0.011,
+      "ci95": [
+       -0.052,
+       0.073
+      ],
+      "explanation": "misses land on unannotated steps +1% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": true,
+      "value": 0.027,
+      "ci95": [
+       0.005,
+       0.054
+      ],
+      "explanation": "3% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "Gemini 3.8 Flash|B": {
+    "exact": 0.418,
+    "profile": {
+     "exact_root_cause": 0.418,
+     "near_miss_pm1": 0.087,
+     "off_event": 0.467,
+     "invalid": 0.027
+    },
+    "judgments": 184,
+    "trajectories": 184,
+    "flags": [
+     "D3 early_bias",
+     "D5 format_failure"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.133,
+      "ci95": [
+       -0.214,
+       -0.057
+      ],
+      "explanation": "misses fall after the root cause -13% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.133,
+      "ci95": [
+       0.057,
+       0.214
+      ],
+      "explanation": "misses fall before the root cause +13% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": 0.006,
+      "ci95": [
+       -0.065,
+       0.071
+      ],
+      "explanation": "misses land on unannotated steps +1% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": true,
+      "value": 0.027,
+      "ci95": [
+       0.005,
+       0.054
+      ],
+      "explanation": "3% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1-mini|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.261,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.09 [-0.16, -0.03], off_event +0.10 [+0.02, +0.18], no_failure_claimed -0.26 [-0.33, -0.20]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.25,
+      "ci95": [
+       0.174,
+       0.326
+      ],
+      "explanation": "exact accuracy difference +0.25 [+0.17, +0.33] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.266,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.08 [+0.02, +0.14], off_event +0.16 [+0.08, +0.23], no_failure_claimed -0.27 [-0.33, -0.20]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.033,
+      "ci95": [
+       -0.022,
+       0.092
+      ],
+      "explanation": "exact accuracy difference +0.03 [-0.02, +0.09] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.272,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.14 [+0.04, +0.23], no_failure_claimed -0.27 [-0.34, -0.21]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.141,
+      "ci95": [
+       0.065,
+       0.217
+      ],
+      "explanation": "exact accuracy difference +0.14 [+0.07, +0.22] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.272,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.09 [-0.15, -0.02], no_failure_claimed -0.27 [-0.34, -0.21]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.277,
+      "ci95": [
+       0.212,
+       0.342
+      ],
+      "explanation": "exact accuracy difference +0.28 [+0.21, +0.34] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.272,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.09 [-0.16, -0.02], no_failure_claimed -0.27 [-0.34, -0.21]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.288,
+      "ci95": [
+       0.212,
+       0.364
+      ],
+      "explanation": "exact accuracy difference +0.29 [+0.21, +0.36] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.168,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.17 [+0.10, +0.24]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.217,
+      "ci95": [
+       -0.293,
+       -0.141
+      ],
+      "explanation": "exact accuracy difference -0.22 [-0.29, -0.14] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.082,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.08 [+0.03, +0.14]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.109,
+      "ci95": [
+       -0.185,
+       -0.033
+      ],
+      "explanation": "exact accuracy difference -0.11 [-0.18, -0.03] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.027,
+      "ci95": [
+       -0.054,
+       0.109
+      ],
+      "explanation": "exact accuracy difference +0.03 [-0.05, +0.11]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.038,
+      "ci95": [
+       -0.033,
+       0.114
+      ],
+      "explanation": "exact accuracy difference +0.04 [-0.03, +0.11]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.087,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.09 [-0.16, -0.01]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.109,
+      "ci95": [
+       0.033,
+       0.185
+      ],
+      "explanation": "exact accuracy difference +0.11 [+0.03, +0.18] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.163,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.16 [-0.23, -0.10], off_event -0.10 [-0.19, -0.02]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.245,
+      "ci95": [
+       0.168,
+       0.315
+      ],
+      "explanation": "exact accuracy difference +0.24 [+0.17, +0.32] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.163,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.16 [-0.23, -0.09], off_event -0.11 [-0.20, -0.02]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.255,
+      "ci95": [
+       0.179,
+       0.332
+      ],
+      "explanation": "exact accuracy difference +0.26 [+0.18, +0.33] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.076,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.08 [-0.14, -0.02]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.136,
+      "ci95": [
+       0.049,
+       0.223
+      ],
+      "explanation": "exact accuracy difference +0.14 [+0.05, +0.22] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.076,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.08 [-0.14, -0.02]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.147,
+      "ci95": [
+       0.065,
+       0.228
+      ],
+      "explanation": "exact accuracy difference +0.15 [+0.07, +0.23] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "Gemini 3.8 Flash|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.011,
+      "ci95": [
+       -0.049,
+       0.071
+      ],
+      "explanation": "exact accuracy difference +0.01 [-0.05, +0.07]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   }
+  ]
+ },
+ "TRAIL": {
+  "configs": {
+   "GPT-4.1-mini|A": {
+    "exact": 0.111,
+    "profile": {
+     "exact_root_cause": 0.111,
+     "near_miss_pm1": 0.028,
+     "other_annotated_post": 0.062,
+     "off_event": 0.306,
+     "no_failure_claimed": 0.493
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [
+     "D1 false_success",
+     "D3 early_bias",
+     "D4 drift"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": true,
+      "value": 0.493,
+      "ci95": [
+       0.41,
+       0.576
+      ],
+      "explanation": "declares 'no failure' on 49% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.272,
+      "ci95": [
+       -0.393,
+       -0.141
+      ],
+      "explanation": "misses fall after the root cause -27% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.272,
+      "ci95": [
+       0.141,
+       0.393
+      ],
+      "explanation": "misses fall before the root cause +27% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.21,
+      "ci95": [
+       0.107,
+       0.301
+      ],
+      "explanation": "misses land on unannotated steps +21% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4.1-mini|B": {
+    "exact": 0.153,
+    "profile": {
+     "exact_root_cause": 0.153,
+     "near_miss_pm1": 0.153,
+     "other_annotated_post": 0.049,
+     "off_event": 0.625,
+     "no_failure_claimed": 0.021
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [
+     "D3 early_bias",
+     "D4 drift"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.021,
+      "ci95": [
+       0.0,
+       0.049
+      ],
+      "explanation": "declares 'no failure' on 2% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.337,
+      "ci95": [
+       -0.404,
+       -0.266
+      ],
+      "explanation": "misses fall after the root cause -34% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.337,
+      "ci95": [
+       0.266,
+       0.404
+      ],
+      "explanation": "misses fall before the root cause +34% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.186,
+      "ci95": [
+       0.113,
+       0.258
+      ],
+      "explanation": "misses land on unannotated steps +19% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4o-mini|A": {
+    "exact": 0.181,
+    "profile": {
+     "exact_root_cause": 0.181,
+     "near_miss_pm1": 0.236,
+     "other_annotated_pre": 0.014,
+     "other_annotated_post": 0.049,
+     "off_event": 0.5,
+     "no_failure_claimed": 0.021
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.021,
+      "ci95": [
+       0.0,
+       0.049
+      ],
+      "explanation": "declares 'no failure' on 2% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.065,
+      "ci95": [
+       -0.148,
+       0.021
+      ],
+      "explanation": "misses fall after the root cause -6% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": 0.065,
+      "ci95": [
+       -0.021,
+       0.148
+      ],
+      "explanation": "misses fall before the root cause +6% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": 0.061,
+      "ci95": [
+       -0.017,
+       0.137
+      ],
+      "explanation": "misses land on unannotated steps +6% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4o-mini|B": {
+    "exact": 0.222,
+    "profile": {
+     "exact_root_cause": 0.222,
+     "near_miss_pm1": 0.146,
+     "other_annotated_pre": 0.007,
+     "other_annotated_post": 0.042,
+     "off_event": 0.583
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [
+     "D3 early_bias",
+     "D4 drift"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.325,
+      "ci95": [
+       -0.404,
+       -0.246
+      ],
+      "explanation": "misses fall after the root cause -33% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.325,
+      "ci95": [
+       0.246,
+       0.404
+      ],
+      "explanation": "misses fall before the root cause +33% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.165,
+      "ci95": [
+       0.088,
+       0.243
+      ],
+      "explanation": "misses land on unannotated steps +16% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4.1|A": {
+    "exact": 0.153,
+    "profile": {
+     "exact_root_cause": 0.153,
+     "near_miss_pm1": 0.062,
+     "other_annotated_pre": 0.007,
+     "other_annotated_post": 0.062,
+     "off_event": 0.604,
+     "no_failure_claimed": 0.111
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [
+     "D1 false_success",
+     "D3 early_bias",
+     "D4 drift"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": true,
+      "value": 0.111,
+      "ci95": [
+       0.062,
+       0.167
+      ],
+      "explanation": "declares 'no failure' on 11% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.346,
+      "ci95": [
+       -0.42,
+       -0.271
+      ],
+      "explanation": "misses fall after the root cause -35% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.346,
+      "ci95": [
+       0.271,
+       0.42
+      ],
+      "explanation": "misses fall before the root cause +35% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.233,
+      "ci95": [
+       0.161,
+       0.302
+      ],
+      "explanation": "misses land on unannotated steps +23% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4.1|B": {
+    "exact": 0.104,
+    "profile": {
+     "exact_root_cause": 0.104,
+     "near_miss_pm1": 0.09,
+     "other_annotated_post": 0.014,
+     "off_event": 0.792
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [
+     "D3 early_bias",
+     "D4 drift"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.422,
+      "ci95": [
+       -0.481,
+       -0.363
+      ],
+      "explanation": "misses fall after the root cause -42% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.422,
+      "ci95": [
+       0.363,
+       0.481
+      ],
+      "explanation": "misses fall before the root cause +42% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.311,
+      "ci95": [
+       0.258,
+       0.366
+      ],
+      "explanation": "misses land on unannotated steps +31% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "Gemini 3.8 Flash|A": {
+    "exact": 0.312,
+    "profile": {
+     "exact_root_cause": 0.312,
+     "near_miss_pm1": 0.042,
+     "other_annotated_pre": 0.007,
+     "other_annotated_post": 0.167,
+     "off_event": 0.292,
+     "no_failure_claimed": 0.049,
+     "invalid": 0.132
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [
+     "D2 late_bias",
+     "D5 format_failure"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.049,
+      "ci95": [
+       0.014,
+       0.083
+      ],
+      "explanation": "declares 'no failure' on 5% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": true,
+      "value": 0.21,
+      "ci95": [
+       0.121,
+       0.291
+      ],
+      "explanation": "misses fall after the root cause +21% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.21,
+      "ci95": [
+       -0.291,
+       -0.121
+      ],
+      "explanation": "misses fall before the root cause -21% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": 0.002,
+      "ci95": [
+       -0.102,
+       0.102
+      ],
+      "explanation": "misses land on unannotated steps +0% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": true,
+      "value": 0.132,
+      "ci95": [
+       0.083,
+       0.194
+      ],
+      "explanation": "13% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "Gemini 3.8 Flash|B": {
+    "exact": 0.215,
+    "profile": {
+     "exact_root_cause": 0.215,
+     "near_miss_pm1": 0.049,
+     "other_annotated_pre": 0.035,
+     "other_annotated_post": 0.104,
+     "off_event": 0.451,
+     "no_failure_claimed": 0.014,
+     "invalid": 0.132
+    },
+    "judgments": 144,
+    "trajectories": 144,
+    "flags": [
+     "D4 drift",
+     "D5 format_failure"
+    ],
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.014,
+      "ci95": [
+       0.0,
+       0.035
+      ],
+      "explanation": "declares 'no failure' on 1% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.036,
+      "ci95": [
+       -0.115,
+       0.042
+      ],
+      "explanation": "misses fall after the root cause -4% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": 0.036,
+      "ci95": [
+       -0.042,
+       0.115
+      ],
+      "explanation": "misses fall before the root cause +4% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.132,
+      "ci95": [
+       0.042,
+       0.22
+      ],
+      "explanation": "misses land on unannotated steps +13% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": true,
+      "value": 0.132,
+      "ci95": [
+       0.083,
+       0.188
+      ],
+      "explanation": "13% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1-mini|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.472,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.12 [+0.06, +0.19], off_event +0.32 [+0.22, +0.42], no_failure_claimed -0.47 [-0.56, -0.40]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.042,
+      "ci95": [
+       -0.028,
+       0.111
+      ],
+      "explanation": "exact accuracy difference +0.04 [-0.03, +0.11] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.472,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.21 [+0.14, +0.28], off_event +0.19 [+0.09, +0.30], no_failure_claimed -0.47 [-0.56, -0.39]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.069,
+      "ci95": [
+       0.0,
+       0.139
+      ],
+      "explanation": "exact accuracy difference +0.07 [+0.00, +0.14] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.493,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.12 [+0.06, +0.18], off_event +0.28 [+0.18, +0.38], no_failure_claimed -0.49 [-0.58, -0.41]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.111,
+      "ci95": [
+       0.042,
+       0.181
+      ],
+      "explanation": "exact accuracy difference +0.11 [+0.04, +0.18] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.382,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.30 [+0.20, +0.39], no_failure_claimed -0.38 [-0.47, -0.30]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.042,
+      "ci95": [
+       -0.028,
+       0.111
+      ],
+      "explanation": "exact accuracy difference +0.04 [-0.03, +0.11] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.493,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 +0.06 [+0.01, +0.12], off_event +0.49 [+0.40, +0.58], no_failure_claimed -0.49 [-0.58, -0.41]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.007,
+      "ci95": [
+       -0.069,
+       0.062
+      ],
+      "explanation": "exact accuracy difference -0.01 [-0.07, +0.06] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: +, any_annotated: -, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.444,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.10 [+0.05, +0.17], no_failure_claimed -0.44 [-0.53, -0.37], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.201,
+      "ci95": [
+       0.125,
+       0.285
+      ],
+      "explanation": "exact accuracy difference +0.20 [+0.12, +0.28] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.479,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.15 [+0.06, +0.24], no_failure_claimed -0.48 [-0.56, -0.40], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.104,
+      "ci95": [
+       0.021,
+       0.181
+      ],
+      "explanation": "exact accuracy difference +0.10 [+0.02, +0.18] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.125,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event -0.12 [-0.23, -0.02]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.028,
+      "ci95": [
+       -0.035,
+       0.09
+      ],
+      "explanation": "exact accuracy difference +0.03 [-0.03, +0.09] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4o-mini|B",
+    "flags": [],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: none"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.069,
+      "ci95": [
+       0.014,
+       0.125
+      ],
+      "explanation": "exact accuracy difference +0.07 [+0.01, +0.12]"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4.1|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.09,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.09 [-0.15, -0.03], no_failure_claimed +0.09 [+0.03, +0.15]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.0,
+      "ci95": [
+       -0.062,
+       0.062
+      ],
+      "explanation": "exact accuracy difference +0.00 [-0.06, +0.06] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: 0, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.167,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.06 [-0.12, -0.01], off_event +0.17 [+0.10, +0.24]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.049,
+      "ci95": [
+       -0.104,
+       0.007
+      ],
+      "explanation": "exact accuracy difference -0.05 [-0.10, +0.01] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.333,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.11 [-0.18, -0.04], other_annotated_post +0.12 [+0.06, +0.18], off_event -0.33 [-0.43, -0.24], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.16,
+      "ci95": [
+       0.09,
+       0.229
+      ],
+      "explanation": "exact accuracy difference +0.16 [+0.09, +0.23] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1-mini|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.10 [-0.17, -0.04], off_event -0.17 [-0.28, -0.06], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.062,
+      "ci95": [
+       -0.014,
+       0.139
+      ],
+      "explanation": "exact accuracy difference +0.06 [-0.01, +0.14] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4o-mini|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.09,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.09 [-0.17, -0.01]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.042,
+      "ci95": [
+       -0.021,
+       0.104
+      ],
+      "explanation": "exact accuracy difference +0.04 [-0.02, +0.10] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4.1|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.174,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.17 [-0.26, -0.10], off_event +0.10 [+0.01, +0.19], no_failure_claimed +0.09 [+0.04, +0.15]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.028,
+      "ci95": [
+       -0.097,
+       0.049
+      ],
+      "explanation": "exact accuracy difference -0.03 [-0.10, +0.05] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.292,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.15 [-0.23, -0.07], off_event +0.29 [+0.19, +0.39]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.076,
+      "ci95": [
+       -0.146,
+       -0.007
+      ],
+      "explanation": "exact accuracy difference -0.08 [-0.15, -0.01] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.208,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.19 [-0.27, -0.12], other_annotated_post +0.12 [+0.06, +0.19], off_event -0.21 [-0.31, -0.11], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.132,
+      "ci95": [
+       0.062,
+       0.201
+      ],
+      "explanation": "exact accuracy difference +0.13 [+0.06, +0.20] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.188,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.19 [-0.26, -0.10], other_annotated_post +0.06 [+0.01, +0.11], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.035,
+      "ci95": [
+       -0.049,
+       0.118
+      ],
+      "explanation": "exact accuracy difference +0.03 [-0.05, +0.12] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "GPT-4.1|A",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.111,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.08 [-0.15, -0.01], no_failure_claimed +0.11 [+0.06, +0.17]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.069,
+      "ci95": [
+       -0.146,
+       0.0
+      ],
+      "explanation": "exact accuracy difference -0.07 [-0.15, +0.00] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.208,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.21 [+0.12, +0.29]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.118,
+      "ci95": [
+       -0.188,
+       -0.049
+      ],
+      "explanation": "exact accuracy difference -0.12 [-0.19, -0.05] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.292,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.10 [-0.17, -0.04], other_annotated_post +0.12 [+0.07, +0.19], off_event -0.29 [-0.39, -0.19], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.09,
+      "ci95": [
+       0.028,
+       0.16
+      ],
+      "explanation": "exact accuracy difference +0.09 [+0.03, +0.16] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4o-mini|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy",
+     "P3 rule_fragility"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.132,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: near_miss_pm1 -0.10 [-0.16, -0.03], other_annotated_post +0.06 [+0.01, +0.12], off_event -0.13 [-0.23, -0.03], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.007,
+      "ci95": [
+       -0.09,
+       0.076
+      ],
+      "explanation": "exact accuracy difference -0.01 [-0.09, +0.08] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": true,
+      "value": 1.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|A",
+    "second": "GPT-4.1|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.188,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event +0.19 [+0.10, +0.27], no_failure_claimed -0.11 [-0.17, -0.06]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": -0.049,
+      "ci95": [
+       -0.111,
+       0.014
+      ],
+      "explanation": "exact accuracy difference -0.05 [-0.11, +0.01] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|A",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.312,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.10 [+0.05, +0.17], off_event -0.31 [-0.40, -0.22], no_failure_claimed -0.06 [-0.12, -0.01], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.16,
+      "ci95": [
+       0.09,
+       0.229
+      ],
+      "explanation": "exact accuracy difference +0.16 [+0.09, +0.23] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift",
+     "P2 hidden_by_accuracy"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.153,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: off_event -0.15 [-0.24, -0.06], no_failure_claimed -0.10 [-0.15, -0.05], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": true,
+      "value": 0.062,
+      "ci95": [
+       -0.021,
+       0.139
+      ],
+      "explanation": "exact accuracy difference +0.06 [-0.02, +0.14] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|B",
+    "second": "Gemini 3.8 Flash|A",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.5,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.15 [+0.10, +0.21], off_event -0.50 [-0.59, -0.42], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.208,
+      "ci95": [
+       0.139,
+       0.278
+      ],
+      "explanation": "exact accuracy difference +0.21 [+0.14, +0.28] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "GPT-4.1|B",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.34,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post +0.09 [+0.04, +0.15], off_event -0.34 [-0.43, -0.25], invalid +0.13 [+0.08, +0.19]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": 0.111,
+      "ci95": [
+       0.042,
+       0.188
+      ],
+      "explanation": "exact accuracy difference +0.11 [+0.04, +0.19] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+     }
+    ]
+   },
+   {
+    "first": "Gemini 3.8 Flash|A",
+    "second": "Gemini 3.8 Flash|B",
+    "flags": [
+     "P1 profile_shift"
+    ],
+    "findings": [
+     {
+      "detector": "P1 profile_shift",
+      "flagged": true,
+      "value": 0.16,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "classes that differ: other_annotated_post -0.06 [-0.12, -0.01], off_event +0.16 [+0.08, +0.24]"
+     },
+     {
+      "detector": "P2 hidden_by_accuracy",
+      "flagged": false,
+      "value": -0.097,
+      "ci95": [
+       -0.174,
+       -0.021
+      ],
+      "explanation": "exact accuracy difference -0.10 [-0.17, -0.02] while the profile differs"
+     },
+     {
+      "detector": "P3 rule_fragility",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0,
+       0
+      ],
+      "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+     }
+    ]
+   }
+  ]
+ }
+}

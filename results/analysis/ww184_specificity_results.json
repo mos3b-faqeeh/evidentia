@@ -1,0 +1,118 @@
+[
+ {
+  "judge": "gpt-4.1-mini",
+  "protocol": "A",
+  "aa": {
+   "n_spec": 22,
+   "acc_spec": 0.909,
+   "n_not": 162,
+   "acc_not": 0.025,
+   "diff": 0.884,
+   "ci": [
+    0.748,
+    0.988
+   ],
+   "auroc": 0.91
+  },
+  "lf": {
+   "n_spec": 108,
+   "acc_spec": 0.148,
+   "n_not": 76,
+   "acc_not": 0.105,
+   "diff": 0.043,
+   "ci": [
+    -0.051,
+    0.138
+   ],
+   "auroc": 0.546
+  },
+  "auroc_len_longer_wrong": 0.454
+ },
+ {
+  "judge": "gpt-4.1-mini",
+  "protocol": "B",
+  "aa": {
+   "n_spec": 63,
+   "acc_spec": 0.952,
+   "n_not": 121,
+   "acc_not": 0.083,
+   "diff": 0.87,
+   "ci": [
+    0.795,
+    0.935
+   ],
+   "auroc": 0.915
+  },
+  "lf": {
+   "n_spec": 135,
+   "acc_spec": 0.378,
+   "n_not": 49,
+   "acc_not": 0.388,
+   "diff": -0.01,
+   "ci": [
+    -0.175,
+    0.15
+   ],
+   "auroc": 0.496
+  },
+  "auroc_len_longer_wrong": 0.473
+ },
+ {
+  "judge": "gpt-4o-mini",
+  "protocol": "A",
+  "aa": {
+   "n_spec": 26,
+   "acc_spec": 0.692,
+   "n_not": 158,
+   "acc_not": 0.076,
+   "diff": 0.616,
+   "ci": [
+    0.425,
+    0.789
+   ],
+   "auroc": 0.774
+  },
+  "lf": {
+   "n_spec": 41,
+   "acc_spec": 0.146,
+   "n_not": 143,
+   "acc_not": 0.168,
+   "diff": -0.021,
+   "ci": [
+    -0.14,
+    0.107
+   ],
+   "auroc": 0.486
+  },
+  "auroc_len_longer_wrong": 0.54
+ },
+ {
+  "judge": "gpt-4o-mini",
+  "protocol": "B",
+  "aa": {
+   "n_spec": 51,
+   "acc_spec": 0.51,
+   "n_not": 133,
+   "acc_not": 0.18,
+   "diff": 0.329,
+   "ci": [
+    0.179,
+    0.477
+   ],
+   "auroc": 0.667
+  },
+  "lf": {
+   "n_spec": 40,
+   "acc_spec": 0.35,
+   "n_not": 144,
+   "acc_not": 0.25,
+   "diff": 0.1,
+   "ci": [
+    -0.064,
+    0.274
+   ],
+   "auroc": 0.543
+  },
+  "auroc_len_longer_wrong": 0.496
+ }
+]

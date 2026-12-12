@@ -1,0 +1,1571 @@
+{
+ "judges": {
+  "GPT-4.1-mini": {
+   "GPT-4.1-mini:A": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.111,
+     "near_miss_pm1": 0.028,
+     "other_annotated_post": 0.062,
+     "off_event": 0.306,
+     "no_failure_claimed": 0.493
+    },
+    "exact_accuracy": 0.111,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": true,
+      "value": 0.493,
+      "ci95": [
+       0.41,
+       0.576
+      ],
+      "explanation": "declares 'no failure' on 49% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.272,
+      "ci95": [
+       -0.392,
+       -0.138
+      ],
+      "explanation": "misses fall after the root cause -27% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.272,
+      "ci95": [
+       0.138,
+       0.392
+      ],
+      "explanation": "misses fall before the root cause +27% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.21,
+      "ci95": [
+       0.107,
+       0.304
+      ],
+      "explanation": "misses land on unannotated steps +21% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4.1-mini:B": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.153,
+     "near_miss_pm1": 0.153,
+     "other_annotated_post": 0.049,
+     "off_event": 0.625,
+     "no_failure_claimed": 0.021
+    },
+    "exact_accuracy": 0.153,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.021,
+      "ci95": [
+       0.0,
+       0.049
+      ],
+      "explanation": "declares 'no failure' on 2% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.337,
+      "ci95": [
+       -0.402,
+       -0.266
+      ],
+      "explanation": "misses fall after the root cause -34% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.337,
+      "ci95": [
+       0.266,
+       0.402
+      ],
+      "explanation": "misses fall before the root cause +34% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.186,
+      "ci95": [
+       0.114,
+       0.258
+      ],
+      "explanation": "misses land on unannotated steps +19% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "paired_B_minus_A": {
+    "exact_root_cause": [
+     0.042,
+     -0.028,
+     0.111
+    ],
+    "near_miss_pm1": [
+     0.125,
+     0.062,
+     0.194
+    ],
+    "other_annotated_pre": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "other_annotated_post": [
+     -0.014,
+     -0.056,
+     0.021
+    ],
+    "off_event": [
+     0.319,
+     0.222,
+     0.424
+    ],
+    "no_failure_claimed": [
+     -0.472,
+     -0.549,
+     -0.396
+    ],
+    "cannot_localize": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "invalid": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "GPT-4o-mini": {
+   "GPT-4o-mini:A": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.181,
+     "near_miss_pm1": 0.236,
+     "other_annotated_pre": 0.014,
+     "other_annotated_post": 0.049,
+     "off_event": 0.5,
+     "no_failure_claimed": 0.021
+    },
+    "exact_accuracy": 0.181,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.021,
+      "ci95": [
+       0.0,
+       0.049
+      ],
+      "explanation": "declares 'no failure' on 2% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.065,
+      "ci95": [
+       -0.145,
+       0.02
+      ],
+      "explanation": "misses fall after the root cause -6% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": 0.065,
+      "ci95": [
+       -0.02,
+       0.145
+      ],
+      "explanation": "misses fall before the root cause +6% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": 0.061,
+      "ci95": [
+       -0.018,
+       0.138
+      ],
+      "explanation": "misses land on unannotated steps +6% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4o-mini:B": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.222,
+     "near_miss_pm1": 0.146,
+     "other_annotated_pre": 0.007,
+     "other_annotated_post": 0.042,
+     "off_event": 0.583
+    },
+    "exact_accuracy": 0.222,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.325,
+      "ci95": [
+       -0.402,
+       -0.245
+      ],
+      "explanation": "misses fall after the root cause -33% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.325,
+      "ci95": [
+       0.245,
+       0.402
+      ],
+      "explanation": "misses fall before the root cause +33% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.165,
+      "ci95": [
+       0.089,
+       0.242
+      ],
+      "explanation": "misses land on unannotated steps +16% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "paired_B_minus_A": {
+    "exact_root_cause": [
+     0.042,
+     -0.021,
+     0.104
+    ],
+    "near_miss_pm1": [
+     -0.09,
+     -0.167,
+     -0.014
+    ],
+    "other_annotated_pre": [
+     -0.007,
+     -0.035,
+     0.014
+    ],
+    "other_annotated_post": [
+     -0.007,
+     -0.042,
+     0.028
+    ],
+    "off_event": [
+     0.083,
+     -0.007,
+     0.174
+    ],
+    "no_failure_claimed": [
+     -0.021,
+     -0.049,
+     0.0
+    ],
+    "cannot_localize": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "invalid": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "GPT-4.1": {
+   "GPT-4.1:A": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.153,
+     "near_miss_pm1": 0.062,
+     "other_annotated_pre": 0.007,
+     "other_annotated_post": 0.062,
+     "off_event": 0.604,
+     "no_failure_claimed": 0.111
+    },
+    "exact_accuracy": 0.153,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": true,
+      "value": 0.111,
+      "ci95": [
+       0.062,
+       0.167
+      ],
+      "explanation": "declares 'no failure' on 11% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.346,
+      "ci95": [
+       -0.419,
+       -0.267
+      ],
+      "explanation": "misses fall after the root cause -35% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.346,
+      "ci95": [
+       0.267,
+       0.419
+      ],
+      "explanation": "misses fall before the root cause +35% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.233,
+      "ci95": [
+       0.159,
+       0.301
+      ],
+      "explanation": "misses land on unannotated steps +23% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "GPT-4.1:B": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.104,
+     "near_miss_pm1": 0.09,
+     "other_annotated_post": 0.014,
+     "off_event": 0.792
+    },
+    "exact_accuracy": 0.104,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declares 'no failure' on 0% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.422,
+      "ci95": [
+       -0.482,
+       -0.366
+      ],
+      "explanation": "misses fall after the root cause -42% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": true,
+      "value": 0.422,
+      "ci95": [
+       0.366,
+       0.482
+      ],
+      "explanation": "misses fall before the root cause +42% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.311,
+      "ci95": [
+       0.26,
+       0.365
+      ],
+      "explanation": "misses land on unannotated steps +31% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "0% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "paired_B_minus_A": {
+    "exact_root_cause": [
+     -0.049,
+     -0.111,
+     0.014
+    ],
+    "near_miss_pm1": [
+     0.028,
+     -0.035,
+     0.083
+    ],
+    "other_annotated_pre": [
+     -0.007,
+     -0.021,
+     0.0
+    ],
+    "other_annotated_post": [
+     -0.049,
+     -0.083,
+     -0.014
+    ],
+    "off_event": [
+     0.188,
+     0.104,
+     0.278
+    ],
+    "no_failure_claimed": [
+     -0.111,
+     -0.167,
+     -0.062
+    ],
+    "cannot_localize": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "invalid": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Gemini 3.8 Flash": {
+   "Gemini 3.8 Flash:A": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.312,
+     "near_miss_pm1": 0.042,
+     "other_annotated_pre": 0.007,
+     "other_annotated_post": 0.167,
+     "off_event": 0.292,
+     "no_failure_claimed": 0.049,
+     "invalid": 0.132
+    },
+    "exact_accuracy": 0.312,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.049,
+      "ci95": [
+       0.014,
+       0.083
+      ],
+      "explanation": "declares 'no failure' on 5% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": true,
+      "value": 0.21,
+      "ci95": [
+       0.121,
+       0.293
+      ],
+      "explanation": "misses fall after the root cause +21% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": -0.21,
+      "ci95": [
+       -0.293,
+       -0.121
+      ],
+      "explanation": "misses fall before the root cause -21% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": false,
+      "value": 0.002,
+      "ci95": [
+       -0.104,
+       0.101
+      ],
+      "explanation": "misses land on unannotated steps +0% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": true,
+      "value": 0.132,
+      "ci95": [
+       0.083,
+       0.188
+      ],
+      "explanation": "13% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "Gemini 3.8 Flash:B": {
+    "judgments": 144,
+    "trajectories": 144,
+    "profile": {
+     "exact_root_cause": 0.215,
+     "near_miss_pm1": 0.049,
+     "other_annotated_pre": 0.035,
+     "other_annotated_post": 0.104,
+     "off_event": 0.451,
+     "no_failure_claimed": 0.014,
+     "invalid": 0.132
+    },
+    "exact_accuracy": 0.215,
+    "findings": [
+     {
+      "detector": "D1 false_success",
+      "flagged": false,
+      "value": 0.014,
+      "ci95": [
+       0.0,
+       0.035
+      ],
+      "explanation": "declares 'no failure' on 1% of failed runs"
+     },
+     {
+      "detector": "D2 late_bias",
+      "flagged": false,
+      "value": -0.036,
+      "ci95": [
+       -0.116,
+       0.039
+      ],
+      "explanation": "misses fall after the root cause -4% more often than a random wrong step"
+     },
+     {
+      "detector": "D3 early_bias",
+      "flagged": false,
+      "value": 0.036,
+      "ci95": [
+       -0.039,
+       0.116
+      ],
+      "explanation": "misses fall before the root cause +4% more often than a random wrong step"
+     },
+     {
+      "detector": "D4 drift",
+      "flagged": true,
+      "value": 0.132,
+      "ci95": [
+       0.042,
+       0.219
+      ],
+      "explanation": "misses land on unannotated steps +13% more often than a random wrong step"
+     },
+     {
+      "detector": "D5 format_failure",
+      "flagged": true,
+      "value": 0.132,
+      "ci95": [
+       0.083,
+       0.194
+      ],
+      "explanation": "13% of verdicts unusable"
+     },
+     {
+      "detector": "D6 abstention",
+      "flagged": false,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "explanation": "declines to localize in 0%"
+     }
+    ]
+   },
+   "paired_B_minus_A": {
+    "exact_root_cause": [
+     -0.097,
+     -0.174,
+     -0.021
+    ],
+    "near_miss_pm1": [
+     0.007,
+     -0.028,
+     0.042
+    ],
+    "other_annotated_pre": [
+     0.028,
+     0.007,
+     0.056
+    ],
+    "other_annotated_post": [
+     -0.062,
+     -0.125,
+     -0.007
+    ],
+    "off_event": [
+     0.16,
+     0.083,
+     0.243
+    ],
+    "no_failure_claimed": [
+     -0.035,
+     -0.076,
+     0.0
+    ],
+    "cannot_localize": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "invalid": [
+     0.0,
+     -0.069,
+     0.076
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "GPT-4.1-mini": [
+   {
+    "detector": "P1 profile_shift",
+    "flagged": true,
+    "value": 0.472,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "classes that differ: near_miss_pm1 +0.12 [+0.06, +0.19], off_event +0.32 [+0.22, +0.42], no_failure_claimed -0.47 [-0.56, -0.39]"
+   },
+   {
+    "detector": "P2 hidden_by_accuracy",
+    "flagged": true,
+    "value": 0.042,
+    "ci95": [
+     -0.028,
+     0.111
+    ],
+    "explanation": "exact accuracy difference +0.04 [-0.03, +0.11] while the profile differs"
+   },
+   {
+    "detector": "P3 rule_fragility",
+    "flagged": false,
+    "value": 0.0,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: +, any_annotated: +, annotated_or_pm1: +"
+   }
+  ],
+  "GPT-4o-mini": [
+   {
+    "detector": "P1 profile_shift",
+    "flagged": true,
+    "value": 0.09,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "classes that differ: near_miss_pm1 -0.09 [-0.17, -0.01]"
+   },
+   {
+    "detector": "P2 hidden_by_accuracy",
+    "flagged": true,
+    "value": 0.042,
+    "ci95": [
+     -0.021,
+     0.104
+    ],
+    "explanation": "exact accuracy difference +0.04 [-0.02, +0.10] while the profile differs"
+   },
+   {
+    "detector": "P3 rule_fragility",
+    "flagged": true,
+    "value": 1.0,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "sign of (second minus first) under exact: +, exact_or_pm1: -, any_annotated: +, annotated_or_pm1: -"
+   }
+  ],
+  "GPT-4.1": [
+   {
+    "detector": "P1 profile_shift",
+    "flagged": true,
+    "value": 0.188,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "classes that differ: off_event +0.19 [+0.10, +0.27], no_failure_claimed -0.11 [-0.17, -0.06]"
+   },
+   {
+    "detector": "P2 hidden_by_accuracy",
+    "flagged": true,
+    "value": -0.049,
+    "ci95": [
+     -0.111,
+     0.014
+    ],
+    "explanation": "exact accuracy difference -0.05 [-0.11, +0.01] while the profile differs"
+   },
+   {
+    "detector": "P3 rule_fragility",
+    "flagged": false,
+    "value": 0.0,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+   }
+  ],
+  "Gemini 3.8 Flash": [
+   {
+    "detector": "P1 profile_shift",
+    "flagged": true,
+    "value": 0.16,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "classes that differ: other_annotated_post -0.06 [-0.12, -0.01], off_event +0.16 [+0.08, +0.24]"
+   },
+   {
+    "detector": "P2 hidden_by_accuracy",
+    "flagged": false,
+    "value": -0.097,
+    "ci95": [
+     -0.174,
+     -0.021
+    ],
+    "explanation": "exact accuracy difference -0.10 [-0.17, -0.02] while the profile differs"
+   },
+   {
+    "detector": "P3 rule_fragility",
+    "flagged": false,
+    "value": 0.0,
+    "ci95": [
+     0,
+     0
+    ],
+    "explanation": "sign of (second minus first) under exact: -, exact_or_pm1: -, any_annotated: -, annotated_or_pm1: -"
+   }
+  ]
+ },
+ "sensitivity_exact": {
+  "GPT-4.1-mini": {
+   "A": 0.049,
+   "B": 0.076
+  },
+  "GPT-4o-mini": {
+   "A": 0.104,
+   "B": 0.097
+  },
+  "GPT-4.1": {
+   "A": 0.062,
+   "B": 0.049
+  },
+  "Gemini 3.8 Flash": {
+   "A": 0.139,
+   "B": 0.146
+  }
+ },
+ "controls": {
+  "GPT-4.1-mini": {
+   "A": "3/4 said no failure",
+   "B": "0/4 said no failure"
+  },
+  "GPT-4o-mini": {
+   "A": "0/4 said no failure",
+   "B": "0/4 said no failure"
+  },
+  "GPT-4.1": {
+   "A": "1/4 said no failure",
+   "B": "0/4 said no failure"
+  },
+  "Gemini 3.8 Flash": {
+   "A": "0/4 said no failure",
+   "B": "1/4 said no failure"
+  }
+ },
+ "by_split": {
+  "GPT-4.1-mini": {
+   "A": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.132
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.033
+    }
+   },
+   "B": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.193
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.0
+    }
+   }
+  },
+  "GPT-4o-mini": {
+   "A": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.228
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.0
+    }
+   },
+   "B": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.281
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.0
+    }
+   }
+  },
+  "GPT-4.1": {
+   "A": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.167
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.1
+    }
+   },
+   "B": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.132
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.0
+    }
+   }
+  },
+  "Gemini 3.8 Flash": {
+   "A": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.377
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.067
+    }
+   },
+   "B": {
+    "gaia": {
+     "n": 114,
+     "exact": 0.272
+    },
+    "swe": {
+     "n": 30,
+     "exact": 0.0
+    }
+   }
+  }
+ },
+ "by_category": {
+  "GPT-4.1-mini": {
+   "A": {
+    "Goal Deviation": [
+     41,
+     0.244
+    ],
+    "Formatting Errors": [
+     29,
+     0.0
+    ],
+    "Tool-related": [
+     9,
+     0.111
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.222
+    ],
+    "Authentication Errors": [
+     2,
+     0.0
+    ],
+    "Task Orchestration": [
+     3,
+     0.0
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.0
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.143
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.0
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.0
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.5
+    ]
+   },
+   "B": {
+    "Goal Deviation": [
+     41,
+     0.39
+    ],
+    "Formatting Errors": [
+     29,
+     0.034
+    ],
+    "Tool-related": [
+     9,
+     0.111
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.0
+    ],
+    "Authentication Errors": [
+     2,
+     0.5
+    ],
+    "Task Orchestration": [
+     3,
+     0.0
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.0
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.286
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.25
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.0
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.0
+    ]
+   }
+  },
+  "GPT-4o-mini": {
+   "A": {
+    "Goal Deviation": [
+     41,
+     0.512
+    ],
+    "Formatting Errors": [
+     29,
+     0.0
+    ],
+    "Tool-related": [
+     9,
+     0.111
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.0
+    ],
+    "Authentication Errors": [
+     2,
+     0.0
+    ],
+    "Task Orchestration": [
+     3,
+     0.333
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.0
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.286
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.0
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.2
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.0
+    ]
+   },
+   "B": {
+    "Goal Deviation": [
+     41,
+     0.561
+    ],
+    "Formatting Errors": [
+     29,
+     0.034
+    ],
+    "Tool-related": [
+     9,
+     0.333
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.111
+    ],
+    "Authentication Errors": [
+     2,
+     0.5
+    ],
+    "Task Orchestration": [
+     3,
+     0.0
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.0
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.143
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.0
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.0
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.5
+    ]
+   }
+  },
+  "GPT-4.1": {
+   "A": {
+    "Goal Deviation": [
+     41,
+     0.293
+    ],
+    "Formatting Errors": [
+     29,
+     0.103
+    ],
+    "Tool-related": [
+     9,
+     0.111
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.222
+    ],
+    "Authentication Errors": [
+     2,
+     0.5
+    ],
+    "Task Orchestration": [
+     3,
+     0.0
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.0
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.143
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.25
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.0
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.25
+    ]
+   },
+   "B": {
+    "Goal Deviation": [
+     41,
+     0.293
+    ],
+    "Formatting Errors": [
+     29,
+     0.0
+    ],
+    "Tool-related": [
+     9,
+     0.0
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.0
+    ],
+    "Authentication Errors": [
+     2,
+     0.5
+    ],
+    "Task Orchestration": [
+     3,
+     0.0
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.0
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.143
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.0
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.0
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.25
+    ]
+   }
+  },
+  "Gemini 3.8 Flash": {
+   "A": {
+    "Goal Deviation": [
+     41,
+     0.683
+    ],
+    "Formatting Errors": [
+     29,
+     0.034
+    ],
+    "Tool-related": [
+     9,
+     0.333
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.444
+    ],
+    "Authentication Errors": [
+     2,
+     0.5
+    ],
+    "Task Orchestration": [
+     3,
+     0.0
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.0
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.429
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.25
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.2
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.75
+    ]
+   },
+   "B": {
+    "Goal Deviation": [
+     41,
+     0.439
+    ],
+    "Formatting Errors": [
+     29,
+     0.103
+    ],
+    "Tool-related": [
+     9,
+     0.0
+    ],
+    "Instruction Non-compliance": [
+     16,
+     0.0
+    ],
+    "Context Handling Failures": [
+     9,
+     0.111
+    ],
+    "Authentication Errors": [
+     2,
+     0.5
+    ],
+    "Task Orchestration": [
+     3,
+     0.667
+    ],
+    "Tool Selection Errors": [
+     7,
+     0.571
+    ],
+    "Poor Information Retrieval": [
+     3,
+     0.0
+    ],
+    "Language-only": [
+     7,
+     0.0
+    ],
+    "Context Handling Failure": [
+     1,
+     0.0
+    ],
+    "Environment Setup Errors": [
+     4,
+     0.25
+    ],
+    "Incorrect Problem Identification": [
+     5,
+     0.0
+    ],
+    "Resource Not Found": [
+     1,
+     0.0
+    ],
+    "Resource Abuse": [
+     3,
+     0.0
+    ],
+    "Tool Output Misinterpretation": [
+     4,
+     0.25
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,35 @@
+
+==== gpt-4.1-mini  (A = F_UNRECOVERED, B = F_MISTAKE; 264 judgments)
+outcome                    A n(%)     B n(%)   diff           95% CI  perm p
+exact_root_cause        35 ( 27%)  30 ( 23%)  +0.04 [-0.05, +0.12]   0.626
+near_miss_pm1           19 ( 14%)  14 ( 11%)  +0.04 [+0.01, +0.08]   0.121
+other_annotated_pre      4 (  3%)   1 (  1%)  +0.02 [+0.00, +0.07]   1.000
+other_annotated_post    21 ( 16%)  31 ( 23%)  -0.08 [-0.15, -0.02]   0.062
+off_event               44 ( 33%)  32 ( 24%)  +0.09 [-0.01, +0.20]   0.125
+no_failure_claimed       9 (  7%)   5 (  4%)  +0.03 [+0.00, +0.08]   0.503
+cannot_localize          0 (  0%)  19 ( 14%)  -0.14 [-0.24, -0.06]   0.004
+  A: misses signed dist median +18 (later 75, earlier 13); pre-critical unique traj 2; near-miss dir {'+1': 16, '-1': 3}
+  B: misses signed dist median +24 (later 71, earlier 7); pre-critical unique traj 1; near-miss dir {'+1': 11, '-1': 3}
+
+==== gpt-4o-mini  (A = F_UNRECOVERED, B = F_MISTAKE; 264 judgments)
+outcome                    A n(%)     B n(%)   diff           95% CI  perm p
+exact_root_cause        11 (  8%)  16 ( 12%)  -0.04 [-0.08, -0.01]   0.129
+near_miss_pm1           19 ( 14%)  20 ( 15%)  -0.01 [-0.11, +0.11]   1.000
+other_annotated_pre      3 (  2%)   3 (  2%)  +0.00 [+0.00, +0.00]   1.000
+other_annotated_post    12 (  9%)   9 (  7%)  +0.02 [-0.05, +0.09]   1.000
+off_event               34 ( 26%)  72 ( 55%)  -0.29 [-0.42, -0.16]   0.000
+no_failure_claimed       3 (  2%)   5 (  4%)  -0.02 [-0.05, +0.00]   1.000
+cannot_localize         50 ( 38%)   7 (  5%)  +0.33 [+0.20, +0.45]   0.000
+  A: misses signed dist median +4 (later 44, earlier 24); pre-critical unique traj 1; near-miss dir {'+1': 12, '-1': 7}
+  B: misses signed dist median -4 (later 35, earlier 69); pre-critical unique traj 1; near-miss dir {'+1': 12, '-1': 8}
+
+==== gpt-4.1  (A = F_UNRECOVERED, B = F_MISTAKE; 264 judgments)
+outcome                    A n(%)     B n(%)   diff           95% CI  perm p
+exact_root_cause        35 ( 27%)  23 ( 17%)  +0.09 [+0.02, +0.18]   0.063
+near_miss_pm1           18 ( 14%)  10 (  8%)  +0.06 [-0.03, +0.16]   0.376
+other_annotated_pre     11 (  8%)  15 ( 11%)  -0.03 [-0.08, +0.00]   0.503
+other_annotated_post    18 ( 14%)  24 ( 18%)  -0.05 [-0.12, +0.01]   0.379
+off_event               50 ( 38%)  55 ( 42%)  -0.04 [-0.14, +0.05]   0.548
+cannot_localize          0 (  0%)   5 (  4%)  -0.04 [-0.10, +0.00]   0.250
+  A: misses signed dist median +5 (later 71, earlier 26); pre-critical unique traj 4; near-miss dir {'+1': 12, '-1': 6}
+  B: misses signed dist median +3 (later 70, earlier 34); pre-critical unique traj 5; near-miss dir {'+1': 7, '-1': 3}
